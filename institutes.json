@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-10-28",
+ "generated": "2026-12-18",
  "institutes": [
   {
    "id": "regional-centre-for-biotechnology-rcb",
@@ -1923,6 +1923,95 @@
      ],
      "others": [],
      "note": "Some seats may use the institute's own test or interview"
+    }
+   }
+  },
+  {
+   "id": "icar-central-institute-of-fisheries-education-cife",
+   "name": "ICAR–Central Institute of Fisheries Education (CIFE)",
+   "state": "Maharashtra",
+   "city": "Mumbai",
+   "type": "ICAR deemed university",
+   "ownership": "Central Government",
+   "agencies": [
+    "ICAR"
+   ],
+   "address": "ICAR-CIFE, Panch Marg, Off Yari Road, Versova, Andheri (West), Mumbai 400061",
+   "department": "Fish Genetics and Biotechnology Division — genetic improvement, molecular genetics, DNA barcoding, cell and stem-cell culture, cultivated seafood, fish proteomics, reproductive biotechnology and bioinformatics.",
+   "degrees": [
+    "Masters",
+    "PhD"
+   ],
+   "programmes": "M.F.Sc Fish Biotechnology (2 years), Ph.D. Fish Biotechnology (3 years), and M.F.Sc / Ph.D. Fish Genetics & Breeding. CIFE does not list an undergraduate biotechnology degree.",
+   "fees": "CIFE’s 2026–27 joining notices list first-year tuition of ₹10,000 (SC/ST students exempt), hostel fee ₹3,000, registration ₹100 and refundable caution money ₹3,000; other charges apply. Check the applicable notice for later-year and full payment details.",
+   "hostel": "Yes — CIFE lists an M.F.Sc boys’ hostel on the old campus, and a Ph.D. boys’ hostel and a girls’ hostel on the new campus. Contact CIFE about allotment and availability.",
+   "website": "https://www.cife.edu.in",
+   "rankings": {},
+   "streams": {
+    "masters": "Fish biotechnology (M.F.Sc); fish genetics & breeding (M.F.Sc)",
+    "phd": "Fish biotechnology (Ph.D.); fish genetics & breeding (Ph.D.)"
+   },
+   "campuses": "Two Mumbai campuses: the old Yari Road campus and the new Panch Marg campus, about 1 km apart. CIFE also has regional centres at Kolkata, Kakinada, Powarkheda, Rohtak and Motipur; biotechnology degree teaching and research is administered by CIFE Mumbai.",
+   "seats": [
+    "M.F.Sc Fish Biotechnology: 6 seats listed on CIFE’s admission page; M.F.Sc Fish Genetics and Breeding: 6 seats. Confirm the intake in the current admission notice.",
+    "Ph.D. Fish Biotechnology: 3 seats listed on CIFE’s admission page; Ph.D. Fish Genetics: 3 seats. Confirm the intake in the current admission notice."
+   ],
+   "eligibility": {
+    "basis": "sourced",
+    "masters": "M.F.Sc.: B.F.Sc. under the 10+2+4 system with at least 60% marks or OGPA 6.50/10.00 (55% or 6.00/10.00 for SC/ST candidates); other equivalent OGPA scales are specified by CIFE. Minimum age 19 years on 31 July in the admission year. Admission is through ICAR AIEEA (PG), followed by ICAR counselling; CIFE’s 2026 joining notice confirms AIEEA (PG)-2026 as the route.",
+    "phd": "Ph.D.: M.F.Sc. or an eligible fisheries qualification specified by CIFE; minimum OGPA 7.5/10 for General/OBC and 7.0/10 for SC/ST candidates. Minimum age 22 years on 31 July in the admission year. Admission is through ICAR AICE-JRF/SRF (Ph.D.) and counselling; CIFE’s 2026 joining notice calls it AIEEA (PhD)-2026. Separate CIFE notices cover in-service and nationally fellowship-qualified candidates.",
+    "maths": "Mathematics is not listed as a requirement for these postgraduate programmes: M.F.Sc. requires B.F.Sc., and Ph.D. requires M.F.Sc. or an eligible equivalent fisheries qualification."
+   },
+   "status": "partly_sourced",
+   "sources": [
+    {
+     "url": "https://www.cife.edu.in/academic-programs-disciplines",
+     "note": "CIFE official academic programmes: M.F.Sc. and Ph.D. Fish Biotechnology and Fish Genetics & Breeding, with durations and syllabi"
+    },
+    {
+     "url": "https://www.cife.edu.in/admission",
+     "note": "CIFE official admission page: listed seats, eligibility and selection information"
+    },
+    {
+     "url": "https://www.cife.edu.in/fish-genetics-biotechnology-division",
+     "note": "CIFE Fish Genetics and Biotechnology Division: research areas, NGS, cell culture, proteomics and training facilities"
+    },
+    {
+     "url": "https://www.cife.edu.in/our-campus",
+     "note": "CIFE official campus page: Mumbai hostels, campuses, regional centres and laboratories"
+    },
+    {
+     "url": "https://www.cife.edu.in/sites/default/files/Commencement%20of%20MFSc%202026_28%20batch.pdf",
+     "note": "CIFE official M.F.Sc. 2026–28 joining notice: AIEEA (PG)-2026 and first-year fee details"
+    },
+    {
+     "url": "https://www.cife.edu.in/sites/default/files/Commencement%20of%20PhD%202026-29%20batch.pdf",
+     "note": "CIFE official Ph.D. 2026–29 joining notice: AIEEA (PhD)-2026 and first-year fee details"
+    },
+    {
+     "url": "https://icar.org.in/sites/default/files/Circulars/Public%20Notice%20PG%20and%20PhD%202026%20Registration%20open.pdf",
+     "note": "ICAR official 2026–27 public notice: AIEEA (PG) and AICE-JRF/SRF (Ph.D.) admissions"
+    }
+   ],
+   "data_collected": "2026-12-18",
+   "last_checked": "2026-12-18 (official CIFE and ICAR programme, admission, fee and campus sources)",
+   "agency": [
+    "ICAR"
+   ],
+   "entrance": {
+    "masters": {
+     "exams": [
+      "icar-aieea-pg"
+     ],
+     "others": [],
+     "note": ""
+    },
+    "phd": {
+     "exams": [
+      "icar-aice-jrf"
+     ],
+     "others": [],
+     "note": ""
     }
    }
   },
