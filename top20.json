@@ -14,7 +14,7 @@
   "NIRF ranks come from public reports of the NIRF 2025 lists; aggregator sites disagree on a few NIT ranks, so the figures used are the ones repeated by most sources. IIT Kharagpur and IIT Roorkee are both entered as overall #7 because overall ranks 6 and 7 were not clearly assigned. NIRF ranks for NIT Tiruchirappalli and NIT Surathkal are not used because those institutes are not in our data yet.",
   "Ties are broken alphabetically. An institute not ranked by NIRF uses a low default standing score."
  ],
- "generated": "2026-10-28",
+ "generated": "2026-12-18",
  "ug": [
   {
    "id": "indian-institute-of-technology-iit-madras",
@@ -1059,6 +1059,28 @@
     "in_top20": false
    },
    {
+    "id": "icar-central-institute-of-fisheries-education-cife",
+    "name": "ICAR–Central Institute of Fisheries Education (CIFE)",
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "ownership": "Central Government",
+    "agencies": [
+     "ICAR"
+    ],
+    "search": "ICAR–Central Institute of Fisheries Education (CIFE)",
+    "unranked": true,
+    "score": 65.0,
+    "parts": {
+     "national_standing": 20,
+     "institution_status": 100,
+     "programme_strength": 65,
+     "support": 100,
+     "data_confidence": 100
+    },
+    "why": "no published NIRF rank found; institute of national importance or a national research institute; PG programme with an institute-level route",
+    "in_top20": false
+   },
+   {
     "id": "icmr-national-institute-of-virology-niv-pune",
     "name": "ICMR-National Institute of Virology (NIV), Pune",
     "state": "Maharashtra",
@@ -1284,9 +1306,7 @@
      "data_confidence": 80
     },
     "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
-    "rank": 20,
-    "tie": false,
-    "in_top20": true
+    "in_top20": false
    },
    {
     "id": "csir-indian-institute-of-integrative-medicine-iiim-jammu",
@@ -1641,6 +1661,30 @@
     "in_top20": false
    },
    {
+    "id": "icar-central-institute-of-fisheries-education-cife",
+    "name": "ICAR–Central Institute of Fisheries Education (CIFE)",
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "ownership": "Central Government",
+    "agencies": [
+     "ICAR"
+    ],
+    "search": "ICAR–Central Institute of Fisheries Education (CIFE)",
+    "unranked": true,
+    "score": 69.0,
+    "parts": {
+     "national_standing": 20,
+     "institution_status": 100,
+     "programme_strength": 85,
+     "support": 100,
+     "data_confidence": 100
+    },
+    "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship or test route",
+    "rank": 20,
+    "tie": true,
+    "in_top20": true
+   },
+   {
     "id": "indian-institute-of-technology-iit-mandi",
     "name": "Indian Institute of Technology (IIT) Mandi",
     "state": "Himachal Pradesh",
@@ -1706,32 +1750,10 @@
     },
     "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD programme with an institute-level route (or details not yet collected)",
     "in_top20": false
-   },
-   {
-    "id": "bric-national-institute-of-plant-genome-research-nipgr-new-d",
-    "name": "BRIC-National Institute of Plant Genome Research (NIPGR), New Delhi",
-    "state": "Delhi",
-    "city": "New Delhi",
-    "ownership": "Central Government",
-    "agencies": [
-     "DBT"
-    ],
-    "search": "BRIC-National Institute of Plant Genome Research (NIPGR), New Delhi",
-    "unranked": true,
-    "score": 56.0,
-    "parts": {
-     "national_standing": 20,
-     "institution_status": 100,
-     "programme_strength": 70,
-     "support": 50,
-     "data_confidence": 50
-    },
-    "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD programme with an institute-level route (or details not yet collected)",
-    "in_top20": false
    }
   ]
  },
- "masters_candidates": 231,
+ "masters_candidates": 232,
  "phd": [
   {
    "id": "icar-indian-agricultural-research-institute-iari",
@@ -2174,28 +2196,28 @@
    "tie": true
   },
   {
-   "id": "indian-institute-of-technology-iit-hyderabad",
-   "name": "Indian Institute of Technology (IIT) Hyderabad",
-   "state": "Telangana",
-   "city": "Hyderabad (Kandi)",
+   "id": "icar-central-institute-of-fisheries-education-cife",
+   "name": "ICAR–Central Institute of Fisheries Education (CIFE)",
+   "state": "Maharashtra",
+   "city": "Mumbai",
    "ownership": "Central Government",
    "agencies": [
-    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+    "ICAR"
    ],
-   "search": "Indian Institute of Technology (IIT) Hyderabad",
+   "search": "ICAR–Central Institute of Fisheries Education (CIFE)",
    "unranked": true,
-   "score": 67.0,
+   "score": 69.0,
    "parts": {
     "national_standing": 20,
     "institution_status": 100,
-    "programme_strength": 100,
-    "support": 70,
-    "data_confidence": 80
+    "programme_strength": 85,
+    "support": 100,
+    "data_confidence": 100
    },
-   "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
+   "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship or test route",
    "rank": 20,
-   "tie": false
+   "tie": true
   }
  ],
- "phd_candidates": 89
+ "phd_candidates": 90
 }
