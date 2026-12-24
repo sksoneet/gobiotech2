@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-18",
+ "generated": "2026-12-20",
  "institutes": [
   {
    "id": "regional-centre-for-biotechnology-rcb",
@@ -768,8 +768,8 @@
     "PhD"
    ],
    "programmes": "B.Tech Biotechnology (4 years), M.Sc Animal Biotechnology, Ph.D. Animal Biotechnology / Animal Biochemistry",
-   "fees": "B.Tech: about ₹1.04 lakh and M.Sc: about ₹58,100 (aggregator figures; confirm whether per year or total)",
-   "hostel": "Not yet verified",
+   "fees": "2025–26 bulletin, semester tuition + examination: UG ₹6,000 + ₹1,000; PG ₹7,500 + ₹1,000; PhD ₹10,000 + ₹1,000. Published initial semester totals including listed hostel/deposit charges: UG ₹29,600; PG ₹38,100; PhD ₹44,600. Second semester: ₹12,000 / ₹18,500 / ₹21,000. Separately, 2026–27 additional paid UG seats require ₹1,00,000 tuition per semester over and above ordinary institute, hostel and mess charges.",
+   "hostel": "Yes — hostels for both boys and girls. 2025–26 semester hostel charges: UG ₹5,000; PG/PhD ₹10,000. Married hostel ₹30,000 annually; international hostel ₹50,000 annually. Apply under hostel rules; allotment is conditional and these room charges do not establish food costs.",
    "website": "https://ndri.res.in",
    "rankings": {
     "NIRF": "2025: Agriculture #2 (from public reports of the NIRF 2025 lists)"
@@ -780,7 +780,11 @@
     "phd": "Animal biotechnology, animal biochemistry"
    },
    "campuses": "Main campus: Karnal. NDRI also has campuses at Bengaluru and Kalyani; the biotechnology programmes listed here are at Karnal. Confirm campus-wise seats.",
-   "seats": [],
+   "seats": [
+    "2025–26 B.Tech Biotechnology: 25 regular seats.",
+    "2025–26 Master’s Veterinary Biotechnology under Animal Biotechnology: 15 seats; PhD Veterinary Biotechnology: 15 seats.",
+    "2026–27 B.Tech Biotechnology: 5 additional paid seats, not the regular intake."
+   ],
    "eligibility": {
     "basis": "sourced",
     "ug": "B.Tech Biotechnology (4 years): 10+2 with PCB or PCM, at least 50% marks; admission through ICAR AIEEA-UG (national). Note: one 2026 summary says ICAR UG admissions have moved to CUET (UG); confirm before applying.",
@@ -801,10 +805,18 @@
     {
      "url": "https://uni-admission.aglasem.com/delhi/iari/",
      "note": "Aglasem: IARI admission 2026 (no regular UG programme)"
+    },
+    {
+     "url": "https://www.ndri.res.in/sites/default/files/Information%20Bulletin%20Academic%20session%202025-26.pdf",
+     "note": "Official 2025–26 bulletin: programme seats, semester fees, hostel charges and distinct institute/ICAR scholarship rates."
+    },
+    {
+     "url": "https://ndri.res.in/sites/default/files/paid%20seat%20UG%202026%20-%20Updated.pdf",
+     "note": "Official 4 August 2026 paid-seat notice: Biotechnology 5, ₹1 lakh per semester additional tuition; NTS exclusion."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "ICAR"
    ],
@@ -830,7 +842,9 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarshipNote": "Rates from the 2025–26 official bulletin: retain the separate institute scholarship and competitive ICAR fellowship schemes below, not additive or universal awards. The 2026–27 additional-paid-seat notice excludes those UG entrants from NTS. Confirm any newer regular-seat fee or award revision.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2025–26 bulletin; 2026–27 additional-paid-seat notice. 2026–27 regular programme intake/fees, actual mess charges and any later scholarship revisions remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "lala-lajpat-rai-university-of-veterinary-animal-sciences-luv",
@@ -1007,8 +1021,8 @@
     "PhD"
    ],
    "programmes": "M.Sc Biotechnology, Ph.D.",
-   "fees": "Not yet verified",
-   "hostel": "Yes",
+   "fees": "2026–27 M.Sc. tuition ₹216 annually in two instalments; other annual/admission charges extra. GAT-B application processing ₹200; additional seat-blocking processing ₹1,100 General/OBC/EWS or ₹500 SC/ST/PwD. Processing fees are not tuition.",
+   "hostel": "Yes — hostel/dormitory allotment governed by Hostel Manual; charges payable on allotment. Admission does not guarantee accommodation.",
    "website": "https://www.jnu.ac.in",
    "rankings": {
     "NIRF": "2025: Overall #9, University #2 (from public reports of the NIRF 2025 lists)",
@@ -1020,7 +1034,8 @@
    },
    "campuses": null,
    "seats": [
-    "School of Biotechnology, main campus: M.Sc Biotechnology, 30 seats in 2026–27 (12 UR, 5 SC, 2 ST, 8 OBC, 3 EWS) plus 2 PwD seats, per JNU’s GAT-B bulletin"
+    "M.Sc. Biotechnology 2026–27: 30 total = UR 12, SC 5, ST 2, OBC 8, EWS 3; 2 PwD reservations are HORIZONTAL within 30, not extra seats.",
+    "M.Sc. Computational and Integrative Sciences: 15 total = UR 6, SC 2, ST 1, OBC 4, EWS 2; 1 horizontal PwD."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -1032,7 +1047,7 @@
    "sources": [
     {
      "url": "https://jnuee.jnu.ac.in/2026/MSc%20information%20bulletin%20through%20GAT-B%202026-27.pdf",
-     "note": "JNU M.Sc Biotechnology bulletin (official)"
+     "note": "Official GAT-B 2026–27 bulletin: Biotechnology 30, horizontal PwD and processing charges."
     },
     {
      "url": "https://www.careers360.com/university/jawaharlal-nehru-university-new-delhi/msc-biotechnology-course",
@@ -1045,10 +1060,18 @@
     {
      "url": "https://jnuee.jnu.ac.in/2026/E-Prospectus_for_PG_programme_2026-27.pdf",
      "note": "JNU PG e-prospectus 2026-27 (official)"
+    },
+    {
+     "url": "https://www.jnu.ac.in/sites/default/files/admission/e-Prospectus-PG-ADOP-2026-27.pdf",
+     "note": "Official 2026–27 annual M.Sc. tuition ₹216 and hostel rules."
+    },
+    {
+     "url": "https://dbt.gov.in/storage/media/czPQAu0frI2VWMIAyS0PrSqIpXPQwxWGIEf9doGK.pdf",
+     "note": "Official supported M.Sc. studentship ₹5,000 and progress condition."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "DBT"
    ],
@@ -1070,7 +1093,22 @@
      "others": [],
      "note": "Some seats may use the institute's own test or interview"
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DBT GAT-B M.Sc. studentship",
+     "amounts": [
+      {
+       "monthly": 5000,
+       "period": "DBT-supported M.Sc. study; second-year continuation requires certified satisfactory progress"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "GAT-B-qualified Indian nationals admitted against DBT-supported M.Sc. Biotechnology or allied-sciences seats only; not every student or admission route."
+    }
+   ],
+   "scholarshipNote": "DBT ₹5,000/month applies only to supported GAT-B Master’s seats; second-year continuation requires certified satisfactory progress. No contingency or universal PhD award inferred.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. PhD intake/fees/support, complete Master’s payable total and current hostel/mess tariff remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "indian-institute-of-technology-iit-delhi",
@@ -1090,8 +1128,8 @@
     "PhD"
    ],
    "programmes": "B.Tech Biochemical Engineering & Biotechnology, M.Tech, Ph.D.; M.Sc through IIT JAM",
-   "fees": "B.Tech: about ₹8 lakh for the programme (as listed by an aggregator)",
-   "hostel": "Yes",
+   "fees": "2026–27 tuition per semester: B.Tech ₹1,00,000; M.Sc. ₹7,500; assistantship/teaching M.Tech ₹17,500; sponsored/non-teaching M.Tech ₹75,000; full-time PhD ₹7,500; part-time/sponsored PhD ₹17,500. Additional institute charges ₹5,750 per semester, insurance ₹500 annually, initial non-refundable charges ₹8,150 and refundable deposits ₹8,000. SC/ST/PwD tuition exemption applies.",
+   "hostel": "Yes — full-time students only, subject to availability; not guaranteed. 2026–27 prospectus lists hostel seat rent ₹8,600 per semester, with additional residential, electricity and mess charges.",
    "website": "https://home.iitd.ac.in",
    "rankings": {
     "NIRF": "2025: Overall #4, Engineering #2 (from public reports of the NIRF 2025 lists)"
@@ -1103,8 +1141,7 @@
    },
    "campuses": null,
    "seats": [
-    "Main campus, Hauz Khas: B.Tech Biochemical Engineering & Biotechnology, 48 gender-neutral seats in the JoSAA 2025 matrix; about 60 including female supernumerary seats (aggregator)",
-    "M.Sc Biological Sciences (code 1305): about 11 seats for 2026–27 through the JAM BT paper (an earlier listing showed 9)"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -1134,10 +1171,14 @@
     {
      "url": "https://www.sciastra.com/blogs/iit-jam-eligibility-criteria",
      "note": "SciAstra: IIT JAM 2026 eligibility by programme"
+    },
+    {
+     "url": "https://home.iitd.ac.in/uploads/PROSPECTUS%202026-27%20English.pdf",
+     "note": "Official 2026–27 prospectus, pp.19–20 and 32–34: tuition, additional charges, hostel and MCM/free-messing schemes."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -1166,7 +1207,33 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "Institute Merit-cum-Means — UG and eligible M.Sc.",
+     "amounts": [
+      {
+       "monthly": 4000,
+       "period": "Monthly; renewal subject to income and academic conditions"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "General/OBC/EWS, family income up to ₹8 lakh annually; approximately 25% of students; renewal requires CGPA and SGPA at least 6.0. Includes tuition exemption; PG coverage includes M.Sc."
+    },
+    {
+     "scheme": "Institute Free Messing and Pocket Allowance",
+     "amounts": [
+      {
+       "monthly": 1000,
+       "period": "Programme-dependent fixed period"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "SC/ST students with annual family income below ₹8 lakh and annual income proof; basic-menu charges covered."
+    }
+   ],
+   "scholarshipNote": "Documented institute schemes, not universal biotech stipends. M.Tech/PhD assistantship rates not verified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. Programme-specific UG/M.Sc./M.Tech/PhD sanctioned seats, full hostel totals and research assistantship rates remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "delhi-technological-university-dtu",
@@ -1262,8 +1329,8 @@
     "PhD"
    ],
    "programmes": "B.Sc Biotechnology, M.Sc Biotechnology, Ph.D.",
-   "fees": "B.Sc Biotechnology: about ₹47,200 total (older listing; JMI fees vary widely by programme)",
-   "hostel": "Yes",
+   "fees": "2026–27 total fees payable per year: B.Sc. Biotechnology ₹10,975; standard M.Sc. Biotechnology ₹10,775; separate short-duration M.Sc. Biotechnology ₹25,775. Related programmes: B.Sc. Biosciences ₹10,775; standard M.Sc. Biosciences ₹15,775; self-financed M.Sc. Biochemistry and Microbiology ₹55,475 each. These are annual programme totals, not tuition-only amounts.",
+   "hostel": "Yes — limited capacity; the 2026–27 prospectus explicitly says accommodation is not guaranteed. Current tariff unverified.",
    "website": "https://www.jmi.ac.in",
    "rankings": {
     "NIRF": "2025: Overall #13, University #4, Engineering #24 (from public reports of the NIRF 2025 lists)",
@@ -1277,8 +1344,8 @@
    },
    "campuses": null,
    "seats": [
-    "Main campus, Jamia Nagar: B.Sc Biotechnology, about 35 seats (older listing)",
-    "M.Sc Biotechnology: 10 DBT-supported seats for 2026 (GAT-B list)"
+    "2026–27 B.Sc. Biotechnology: 40; standard M.Sc. Biotechnology: 32 + 10 (the 10 use GAT-B); separate short-duration M.Sc. Biotechnology: 25.",
+    "B.Sc. Biosciences: 40; standard M.Sc. Biosciences: 22; self-financed M.Sc. Biochemistry: 32; evening M.Sc. Microbiology: 32."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -1304,10 +1371,14 @@
     {
      "url": "https://www.etvbharat.com/en/state/jamia-invites-applications-for-vacant-seats-enn26080503649",
      "note": "ETV Bharat: JMI vacant-seat notice 2026-27"
+    },
+    {
+     "url": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/UniversityProspectus/University_Prospectus_2026_2027.pdf",
+     "note": "Official 2026–27 prospectus p.31: annual fees and programme seats; hostel capacity warning."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [],
    "entrance": {
     "ug": {
@@ -1334,7 +1405,10 @@
      "others": [],
      "note": "Some seats may use the institute's own test or interview"
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "GAT-B seats confirmed, but exact programme studentship and PhD fellowship rates were not established in the passages read.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. PhD fees/vacancies, separate tuition components, exact scholarship rates and hostel tariff remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "jamia-hamdard",
@@ -1422,8 +1496,8 @@
     "PhD"
    ],
    "programmes": "M.Biotechnology (M.Sc-level programme with its own entrance), Ph.D.",
-   "fees": "Not yet verified",
-   "hostel": "Yes",
+   "fees": "Historical August 2025 M.Sc./M.Biotechnology prospectus: tuition ₹700 FOR TWO YEARS, laboratory ₹80 for two years, pot money ₹480 for two years, Gymkhana ₹80 for two years; registration ₹25, caution ₹100, refundable hostel security ₹1,000 listed separately. Generic security line does not establish M.Biotechnology hostel eligibility; 2026 revision not verified.",
+   "hostel": "No — the August 2025 programme-specific table lists hostel “No” for AIIMS Delhi M.Biotechnology and M.Sc. Courses. This is not a statement about all AIIMS programmes; newer-cycle and PhD arrangements need confirmation.",
    "website": "https://www.aiims.edu",
    "rankings": {
     "NIRF": "2025: Overall #8 (from public reports of the NIRF 2025 lists)"
@@ -1434,7 +1508,7 @@
    },
    "campuses": null,
    "seats": [
-    "M.Biotechnology: 18 seats in 2025 (official exam page summary); about 63 seats across all non-nursing M.Sc and M.Biotechnology programmes at AIIMS New Delhi in 2026"
+    "M.Biotechnology August 2025: 18 seats = UR 7, OBC 5, SC 3, ST 1, EWS 2; 1 PwBD within total. Not confirmed 2026/2027 intake."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -1463,10 +1537,14 @@
     {
      "url": "https://inphd.com/?p=8288",
      "note": "InPhD: AIIMS Delhi PhD July 2026"
+    },
+    {
+     "url": "https://docs.aiimsexams.ac.in/sites/Prospectus%202025%20M.Sc.pdf",
+     "note": "Official 2025 prospectus: M.Biotechnology 18; ₹700 tuition for TWO YEARS; programme table hostel/stipend No."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-09 (checked against official brochures/notices and 2026 admission pages)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -1487,7 +1565,10 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "2025 programme table lists stipend “No” for Delhi M.Biotechnology/M.Sc. This does not rule out separately awarded external scholarships or PhD fellowships.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: August 2025 prospectus. 2026/2027 Master’s revision, relevant PhD intake/fees/hostels and external scholarships remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "icar-indian-agricultural-research-institute-iari",
@@ -1506,8 +1587,8 @@
     "PhD"
    ],
    "programmes": "M.Sc and Ph.D. in biotechnology-related disciplines",
-   "fees": "Not yet verified",
-   "hostel": "Yes",
+   "fees": "2025–26 M.Sc./M.Tech tuition ₹5,000 per semester. First-year academic totals ₹21,400 first semester (includes ₹10,000 refundable caution), ₹5,000 second; second year ₹8,600 first / ₹5,000 second. PhD tuition ₹6,000 per semester; first year ₹24,400 / ₹6,000, second year ₹9,600 / ₹6,000. Prior ₹10,000 ICAR seat-acceptance payment avoids duplicate listed caution. SC/ST tuition reimbursement follows applicable rules; hostel/mess extra.",
+   "hostel": "Yes — limited, not guaranteed, allotted semester by semester. 2025–26 annual old-hostel room ₹10,000 single / ₹6,000 shared plus utilities ₹6,000. New Madhumas/Phalguni single room ₹30,000 common bathroom / ₹96,000 attached kitchenette/bathroom plus utilities ₹6,000. Refundable caution ₹10,000; annual escalation specified, mess separate.",
    "website": "https://www.iari.res.in",
    "rankings": {
     "NIRF": "2025: Agriculture #1 (from public reports of the NIRF 2025 lists)"
@@ -1517,7 +1598,9 @@
     "phd": "Agricultural biotechnology, molecular biology"
    },
    "campuses": null,
-   "seats": [],
+   "seats": [
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
+   ],
    "eligibility": {
     "basis": "sourced",
     "masters": "M.Sc Agricultural Biotechnology: bachelor’s in agriculture, veterinary, fisheries, biotechnology or a related subject; admission through ICAR AIEEA-PG (national). Confirm against the current bulletin. 2026 cycle: ICAR AIEEA (PG) is conducted by the NTA on behalf of ICAR (CBT, 4 July 2026; registration closed 10 June 2026). Eligibility is a 4-, 5- or 5.5-year bachelor’s degree in the relevant discipline.",
@@ -1537,10 +1620,14 @@
     {
      "url": "https://uni-admission.aglasem.com/delhi/iari/",
      "note": "Aglasem: IARI admission 2026 (no regular UG programme)"
+    },
+    {
+     "url": "https://www.iari.res.in/files/PG-School/Information_Bulletin_08092025.pdf",
+     "note": "Official 2025–26 bulletin pp.29–30 fees/hostel; fellowship annexure records pending decision."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "ICAR"
    ],
@@ -1559,7 +1646,10 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "Bulletin refers to ICAR fellowship guidelines and SGPA at least 6.5/conduct. Annexure V says decision on deemed-university institute fellowships awaited. No fixed institute PhD stipend asserted; valid external fellowship route separate.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2025–26. Programme-specific molecular-biotechnology intake, later fee revisions, fellowship decision/rates and mess bills remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "south-asian-university-sau",
@@ -1711,8 +1801,8 @@
     "Masters"
    ],
    "programmes": "No B.Sc Biotechnology at DU. Allied UG: B.Sc (Hons) Biochemistry / Microbiology / Biological Sciences and B.Sc Life Sciences in colleges. PG: M.Sc Plant Molecular Biology & Biotechnology",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "2026–27 PMBB M.Sc.: first-year admission fee ₹12,436 (PwBD ₹3,109; selected orphan category ₹10); second year ₹11,622 (PwBD ₹2,906). PhD admission fee ₹8,087; recurring charging period not specified. PG examination-fee heading has no numeric amount; these are not tuition-only quotations.",
+   "hostel": "Yes — department lists Geetanjali women’s hostel and PG men’s hostel as student-support services. Availability and charges unverified.",
    "website": "https://www.du.ac.in",
    "rankings": {
     "NIRF": "2025: University #5 (from public reports of the NIRF 2025 lists)"
@@ -1723,7 +1813,7 @@
    },
    "campuses": "UG life-science seats sit in the colleges, where CUET UG seats are counted college-wise: for example Hansraj, Miranda House, Sri Venkateswara, Gargi, Kirori Mal, Ramjas, Shivaji and Zakir Husain Delhi College (B.Sc Life Sciences and related programmes). The department-level M.Sc Plant Molecular Biology & Biotechnology is on the university campus (confirm campus and intake).",
    "seats": [
-    "M.Sc Plant Molecular Biology & Biotechnology: seats filled on GAT-B 2026 merit; spot round 1 held on 8 August 2026 (department notice)"
+    "M.Sc. Plant Molecular Biology and Biotechnology 2026–27: 25 total, 15 CUET-PG + 10 GAT-B; university supernumerary rules apply."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -1748,10 +1838,30 @@
     {
      "url": "https://www.tribuneindia.com/news/delhi/delhi-university-opens-registration-for-one-year-pg-programmes-releases-key-admission-updates/",
      "note": "The Tribune: DU PG and M.Sc PMBB updates"
+    },
+    {
+     "url": "https://dpmb.ac.in/index.php?page=fee-structure",
+     "note": "Official 2026–27 first-/second-year and PhD admission charges."
+    },
+    {
+     "url": "https://www.dpmb.ac.in/index.php?page=admission-procedure",
+     "note": "Official 2026–27 PMBB 25 seats, 15 CUET-PG and 10 GAT-B."
+    },
+    {
+     "url": "https://dpmb.ac.in/index.php?page=fee-and-fellowships",
+     "note": "Undated departmental legacy scholarship amounts and selection rules."
+    },
+    {
+     "url": "https://dpmb.ac.in/index.php?page=life-support",
+     "note": "Official women’s and men’s hostel support links."
+    },
+    {
+     "url": "https://dbt.gov.in/storage/media/czPQAu0frI2VWMIAyS0PrSqIpXPQwxWGIEf9doGK.pdf",
+     "note": "Official DBT Master’s supported-seat studentship and continuation rules."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-09 (checked against official brochures/notices and 2026 admission pages)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [],
    "entrance": {
     "ug": {
@@ -1769,7 +1879,55 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DBT GAT-B M.Sc. studentship",
+     "amounts": [
+      {
+       "monthly": 5000,
+       "period": "DBT-supported M.Sc. study; second-year continuation requires certified satisfactory progress"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "GAT-B-qualified Indian nationals admitted against DBT-supported M.Sc. Biotechnology or allied-sciences seats only; not every student or admission route."
+    },
+    {
+     "scheme": "Monsanto Post Graduate Scholarship — undated listing",
+     "amounts": [
+      {
+       "monthly": 400,
+       "period": "12 months, July–June"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Four PMBB recommendations: two Part I by entrance merit, two Part II by combined semesters I–II merit; current availability unverified."
+    },
+    {
+     "scheme": "South Campus Endowment Scholarships — undated listing",
+     "amounts": [
+      {
+       "monthly": 250,
+       "period": "10 months, July–April"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Entrance/Part I merit or merit-cum-means categories; Part I merit at least 60%; selected by committee, relevant categories exclude concurrent scholarship."
+    },
+    {
+     "scheme": "University Post Graduate Scholarship — undated listing",
+     "amounts": [
+      {
+       "monthly": 400,
+       "period": "24 months"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "DU B.Sc. (Hons.) graduates; three awards across South Campus areas, one each—not three PMBB awards; current availability unverified."
+    }
+   ],
+   "scholarshipNote": "DBT studentship only for supported GAT-B seats, not automatically the 15 CUET-PG seats. Departmental legacy scholarship page is undated; confirm current sanction before budgeting. Unspecified Jawahar Bhawan Trust amounts omitted.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. PhD intake/recurring fees, current legacy award availability, contingency and hostel/mess rates remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "indian-institute-of-technology-iit-bombay",
@@ -1789,8 +1947,8 @@
     "PhD"
    ],
    "programmes": "M.Sc Biotechnology (2 years, DBT-sponsored), Ph.D. No B.Tech in biotechnology found",
-   "fees": "Not yet verified",
-   "hostel": "Yes",
+   "fees": "JAM 2025 new M.Sc. entrants, Autumn 2025–26: academic fee ₹36,500 GEN/EWS/OBC-NCL or ₹28,250 SC/ST/PwD. Semester academic charges, not tuition-only or full-programme totals; hostel and mess extra.",
+   "hostel": "Yes — Autumn 2025–26 M.Sc. entrants: hostel ₹19,700 and semester mess advance ₹27,000, separately payable.",
    "website": "https://www.iitb.ac.in",
    "rankings": {
     "NIRF": "2025: Overall #3, Engineering #3 (from public reports of the NIRF 2025 lists)"
@@ -1801,7 +1959,7 @@
    },
    "campuses": null,
    "seats": [
-    "M.Sc Biotechnology (code 1204): 35 seats for 2026–27 (General 14 incl. PwD, EWS 4, OBC 9, SC 5 incl. PwD, ST 3); also 3 seats in the M.Sc–Ph.D. dual degree in Environmental Science and Engineering open to the BT paper"
+    "M.Sc. Biotechnology 2025–26: 35 sanctioned seats = GE 14, EWS 4, OBC 9, SC 5, ST 3. PwD reservation is horizontal, not additional. A newer cycle was not verified in this review."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -1830,10 +1988,22 @@
     {
      "url": "https://www.sciastra.com/blogs/iit-jam-eligibility-criteria",
      "note": "SciAstra: IIT JAM 2026 eligibility by programme"
+    },
+    {
+     "url": "https://acad.iitb.ac.in/msc-new-entrants-fees-2025",
+     "note": "Official Autumn 2025–26 M.Sc. entrant academic/hostel/mess charges."
+    },
+    {
+     "url": "https://acad.iitb.ac.in/sites/default/files/Seat%20Matrix%20-%202025-2026.pdf",
+     "note": "Official sanctioned 2025–26 M.Sc. matrix: Biotechnology 35, horizontal PwD."
+    },
+    {
+     "url": "https://acad.iitb.ac.in/sites/default/files/TeachingAssistant.pdf",
+     "note": "Official PhD TA revision effective 1 January 2023; stage rates, review and duration."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "DBT",
     "GoI autonomous"
@@ -1851,7 +2021,26 @@
      "others": [],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "Institute PhD Teaching Assistantship",
+     "amounts": [
+      {
+       "monthly": 37000,
+       "period": "First two years"
+      },
+      {
+       "monthly": 42000,
+       "period": "Third–fifth years after satisfactory review"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Only eligible TA-category admits with required degree/test qualification; maximum five years, ending earlier on thesis submission/category change/cancellation. Enhancement requires satisfactory progress seminar."
+    }
+   ],
+   "scholarshipNote": "TA rates effective 1 January 2023 in official schedule; category-specific, not every PhD admit. M.Tech assistantship must not be assigned to M.Sc. Biotechnology; no universal M.Sc. stipend verified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2025–26 M.Sc.; TA rates effective 2023. Newer Master’s cycle, biomedical M.Tech fees/intake, doctoral intake/fees and annual contingency remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "institute-of-chemical-technology-ict-mumbai",
@@ -1943,8 +2132,8 @@
     "PhD"
    ],
    "programmes": "M.F.Sc Fish Biotechnology (2 years), Ph.D. Fish Biotechnology (3 years), and M.F.Sc / Ph.D. Fish Genetics & Breeding. CIFE does not list an undergraduate biotechnology degree.",
-   "fees": "CIFE’s 2026–27 joining notices list first-year tuition of ₹10,000 (SC/ST students exempt), hostel fee ₹3,000, registration ₹100 and refundable caution money ₹3,000; other charges apply. Check the applicable notice for later-year and full payment details.",
-   "hostel": "Yes — CIFE lists an M.F.Sc boys’ hostel on the old campus, and a Ph.D. boys’ hostel and a girls’ hostel on the new campus. Contact CIFE about allotment and availability.",
+   "fees": "2026–29 PhD first year published total ₹21,700: caution ₹3,000 refundable, hostel ₹3,000, registration ₹100, tuition ₹10,000, student activities ₹1,000, exams ₹2,000, ID ₹100, alumni ₹500, insurance ₹2,000. SC/ST tuition exempt. ₹11,700 is the REMAINING payment, not the total. M.F.Sc. 2026–28 lists tuition ₹10,000 and hostel ₹3,000 in each year; other charges extra.",
+   "hostel": "Yes — M.F.Sc boys’ hostel on old campus; PhD boys’ and girls’ hostel provision confirmed by official student-welfare/warden listings. 2026 PhD first-year hostel fee ₹3,000. Allotment entitlement and mess charges need confirmation.",
    "website": "https://www.cife.edu.in",
    "rankings": {},
    "streams": {
@@ -1953,8 +2142,9 @@
    },
    "campuses": "Two Mumbai campuses: the old Yari Road campus and the new Panch Marg campus, about 1 km apart. CIFE also has regional centres at Kolkata, Kakinada, Powarkheda, Rohtak and Motipur; biotechnology degree teaching and research is administered by CIFE Mumbai.",
    "seats": [
-    "M.F.Sc Fish Biotechnology: 6 seats listed on CIFE’s admission page; M.F.Sc Fish Genetics and Breeding: 6 seats. Confirm the intake in the current admission notice.",
-    "Ph.D. Fish Biotechnology: 3 seats listed on CIFE’s admission page; Ph.D. Fish Genetics: 3 seats. Confirm the intake in the current admission notice."
+    "M.F.Sc Fish Biotechnology: 6 seats listed on official admission page; Fish Genetics and Breeding: 6 seats.",
+    "Ph.D. Fish Biotechnology: 3 seats; Fish Genetics: 3 seats.",
+    "Undated programme listing: annual Academic Council decisions/current admission notices govern actual intake."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -1970,7 +2160,7 @@
     },
     {
      "url": "https://www.cife.edu.in/admission",
-     "note": "CIFE official admission page: listed seats, eligibility and selection information"
+     "note": "Official undated Fish Biotechnology seats 6 M.F.Sc./3 PhD; annual intake governed by notices."
     },
     {
      "url": "https://www.cife.edu.in/fish-genetics-biotechnology-division",
@@ -1986,15 +2176,23 @@
     },
     {
      "url": "https://www.cife.edu.in/sites/default/files/Commencement%20of%20PhD%202026-29%20batch.pdf",
-     "note": "CIFE official Ph.D. 2026–29 joining notice: AIEEA (PhD)-2026 and first-year fee details"
+     "note": "Official 8 October 2026 PhD joining notice: total ₹21,700; remaining ₹11,700; SC/ST tuition exemption."
     },
     {
      "url": "https://icar.org.in/sites/default/files/Circulars/Public%20Notice%20PG%20and%20PhD%202026%20Registration%20open.pdf",
      "note": "ICAR official 2026–27 public notice: AIEEA (PG) and AICE-JRF/SRF (Ph.D.) admissions"
+    },
+    {
+     "url": "http://www.cife.edu.in/sites/default/files/Commencement%20of%20MFSc%202026_28%20batch.pdf",
+     "note": "Official M.F.Sc. 2026–28 yearly tuition ₹10,000 and hostel ₹3,000."
+    },
+    {
+     "url": "https://www.cife.edu.in/students-welfare",
+     "note": "Official boys’/girls’ hostel welfare and warden listings."
     }
    ],
    "data_collected": "2026-12-18",
-   "last_checked": "2026-12-18 (official CIFE and ICAR programme, admission, fee and campus sources)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "ICAR"
    ],
@@ -2013,7 +2211,10 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "Current institutional fellowship amount/tenure/eligibility not verified. Temporary project-JRF employment calls are not evidence of a universal enrolled-student scholarship.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–29 PhD / 2026–28 M.F.Sc.; undated programme seats. Current sanctioned seat matrix, later PhD complete bills, full M.F.Sc. annual totals, institutional fellowship rates and mess charges remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "savitribai-phule-pune-university-sppu",
@@ -2485,8 +2686,8 @@
     "PhD"
    ],
    "programmes": "B.Tech Biotechnology, M.Sc Molecular Biology & Biotechnology (also 5-year integrated M.Sc listed), Ph.D. Biotechnology (8 seats)",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "2026–27 self-supporting B.Tech Biotechnology tuition ₹81,740 per semester; institutional totals ₹1,25,955 first semester and ₹91,785 subsequently. College of Agriculture M.Sc.: tuition ₹21,190 per semester, initial total ₹65,345, subsequent ₹31,175. PhD: tuition ₹25,850, initial ₹69,610, subsequent ₹35,440. Hostel/mess not established by these institutional totals.",
+   "hostel": "Yes — prospectus semester room rent ₹7,060 cubicle or ₹2,370 dormitory; electricity ₹3,540; common-room fund ₹1,190. Annual maintenance ₹2,370; utensils/crockery ₹700; fresh refundable security ₹9,430. Mess expenditure separate.",
    "website": "https://www.pau.edu",
    "rankings": {
     "NIRF": "2025: Agriculture #3, Overall #81 (from public reports of the NIRF 2025 lists)"
@@ -2498,10 +2699,8 @@
    },
    "campuses": null,
    "seats": [
-    "B.Tech Biotechnology: 60 seats through the PAU Common Entrance Test (CET)",
-    "M.Sc Biotechnology: 10 seats through GAT-B",
-    "M.Sc Molecular Biology & Biotechnology: 16 seats plus 7 ICAR seats through PAU’s Master’s Entrance Test (MET)",
-    "Ph.D. Biotechnology: 8 seats (AIU listing)"
+    "B.Tech Biotechnology 2026–27: 75 total = 60 general/reserved + 15 ICAR nominees.",
+    "M.Sc. Molecular Biology & Biotechnology MET route: 23 total = 12 + 4 MET-Agri + 7 ICAR nominees; additional GAT-B M.Sc. (Agri.) route 10 seats."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -2531,10 +2730,18 @@
     {
      "url": "https://uni-admission.aglasem.com/punjab/pau-ludhiana/",
      "note": "Aglasem: PAU admission 2026"
+    },
+    {
+     "url": "https://www.pau-apms.in/prospectus/Prospectus2026.pdf",
+     "note": "Official 2026–27 prospectus pp.33,37,63,69,81: seats, institutional fees, hostel and selective awards; DBT ₹5,000 printed."
+    },
+    {
+     "url": "https://dbt.gov.in/storage/media/czPQAu0frI2VWMIAyS0PrSqIpXPQwxWGIEf9doGK.pdf",
+     "note": "Official GAT-B 2026: Agricultural Biotechnology studentship ₹7,500/month, conflicting with PAU prospectus."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-09 (checked against official brochures/notices and 2026 admission pages)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "ICAR"
    ],
@@ -2557,7 +2764,44 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "University postgraduate fellowship",
+     "amounts": [
+      {
+       "monthly": 2000,
+       "period": "Duration not specified in the 2026–27 passage"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "One award for first seven students, additional award for each further seven or part thereof; discipline needs at least three students."
+    },
+    {
+     "scheme": "ICAR postgraduate National Talent Scholarship",
+     "amounts": [
+      {
+       "monthly": 5000,
+       "period": "Full PG degree, subject to ICAR conditions"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Eligible ICAR nominees through AIEEA-PG."
+    },
+    {
+     "scheme": "ICAR PG scholarship — PAU prospectus",
+     "amounts": [
+      {
+       "monthly": 12640,
+       "period": "Tenure not specified in the cited passage"
+      }
+     ],
+     "annualContingency": 6000,
+     "eligibility": "Selected ICAR-nominated Master’s students; verify applicable ICAR award notice."
+    }
+   ],
+   "scholarshipNote": "UNRESOLVED DBT AMOUNT: PAU 2026–27 prospectus prints ₹5,000/month, while national GAT-B 2026 lists ₹7,500/month for M.Sc. Agricultural Biotechnology. Obtain PAU confirmation; neither figure is presented as the guaranteed payable rate. Other awards are selective, not universal.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. Biotechnology PhD intake, actual mess bills, final DBT amount and programme-specific doctoral fellowship remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "punjabi-university-patiala-and-affiliated-colleges",
@@ -3106,8 +3350,8 @@
     "PhD"
    ],
    "programmes": "B.Tech Biosciences and Bioengineering (79 seats), M.Sc Biotechnology (about 35–37 seats), Ph.D.",
-   "fees": "B.Tech: first-year fees about ₹2.30 lakh (Collegedunia)",
-   "hostel": "Yes",
+   "fees": "2026–27 M.Sc.: General/EWS/OBC tuition ₹3,000 per semester; SC/ST/PwD nil. First autumn total ₹58,550 Dining & Residing or ₹23,300 Non-Dining & Non-Residing. Regular PhD General/EWS/OBC tuition ₹2,500 per semester; initial Dining & Residing total ₹66,900. Working-professional PhD tuition is separately ₹25,000.",
+   "hostel": "Yes — 2026–27 M.Sc. semester accommodation ₹5,000, electricity ₹2,500, adjustable mess advance ₹21,750. PhD: accommodation ₹6,000, electricity ₹3,000, mess advance ₹26,100. These programme schedules are not interchangeable.",
    "website": "https://iitr.ac.in",
    "rankings": {
     "NIRF": "2025: Overall #7, Engineering #6 (from public reports of the NIRF 2025 lists)"
@@ -3119,8 +3363,7 @@
    },
    "campuses": null,
    "seats": [
-    "Main campus, Roorkee: B.Tech Biosciences and Bioengineering, 79 seats; M.Sc Biotechnology, about 35–37 seats (Collegedunia, older)",
-    "M.Sc Biosciences and Bioengineering (code 1806): 35 seats for 2026–27 through the JAM BT paper (General 14 incl. PwD, EWS 4, OBC 9, SC 5, ST 3)"
+    "M.Sc. Bioscience and Bioengineering, JAM 2026, code 1806, BT paper: 35 sanctioned seats. PwD reservations are within, not additional to, intake."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -3154,10 +3397,30 @@
     {
      "url": "https://www.sciastra.com/blogs/iit-jam-eligibility-criteria",
      "note": "SciAstra: IIT JAM 2026 eligibility by programme"
+    },
+    {
+     "url": "https://iitr.ac.in/Academics/static/Institute_Fee/2026-27/MSc.pdf",
+     "note": "Official 2026–27 M.Sc. fee table."
+    },
+    {
+     "url": "https://iitr.ac.in/Academics/static/Institute_Fee/2026-27/PhD.pdf",
+     "note": "Official 2026–27 PhD fee table."
+    },
+    {
+     "url": "https://iitr.ac.in/Academics/static/Notifications/General%20Notifications/Senate_108.16.pdf",
+     "note": "Official JAM 2026 seat matrix: Bioscience and Bioengineering 35; horizontal PwD."
+    },
+    {
+     "url": "https://iitr.ac.in/Academics/static/Admission/PhD/Spring%202026/Phd._brochure__FINAL_S26.pdf",
+     "note": "Spring 2026 PhD assistantship duration and performance conditions."
+    },
+    {
+     "url": "https://iitr.ac.in/Academics/SAKUNTALA.html",
+     "note": "Official SAKUNTALA eligibility; amount described only as at par."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -3182,7 +3445,10 @@
      "others": [],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "Spring 2026 PhD brochure: discretionary institute assistantships for up to five years, renewed on satisfactory performance. Exact monthly rate not verified. SAKUNTALA support is described as at par with institute assistantship, not a verified numeric award.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. Current UG fees/intake, other PG/PhD sanctioned seats and exact assistantship/contingency amounts remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "graphic-era-deemed-to-be-university",
@@ -3796,8 +4062,8 @@
     "PhD"
    ],
    "programmes": "B.Tech Biological Sciences and Bioengineering (4 years, 42 seats), M.Tech Biological Sciences and Bioengineering (DBT-supported), Ph.D.",
-   "fees": "M.Tech: about ₹48,550 (Collegedekho, per year)",
-   "hostel": "Not yet verified",
+   "fees": "2026–27 first-semester UG full tuition ₹1,00,000; initial hosteller total ₹1,58,415. December 2026 new-PG schedule: regular M.Tech tuition ₹5,000 per semester, initial General/OBC hosteller total ₹63,025; regular PhD tuition ₹2,500, initial total ₹60,525. Sponsored/part-time tuition separately ₹25,000. Initial totals include deposits; they are not annual fees.",
+   "hostel": "Yes — halls and hosteller schedules confirmed. UG initial mess establishment ₹13,360; December-entry PG ₹15,450. These are establishment charges, not verified all-inclusive food bills.",
    "website": "https://www.iitk.ac.in/bsbe",
    "rankings": {
     "NIRF": "2025: Overall #5 (from public reports of the NIRF 2025 lists)"
@@ -3809,7 +4075,7 @@
    },
    "campuses": null,
    "seats": [
-    "B.Tech Biological Sciences and Bioengineering: 42 gender-neutral seats plus 11 female-only seats in the JoSAA 2025 matrix (53 in all)"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -3835,10 +4101,22 @@
     {
      "url": "https://seo-fe.vedantu.com/jee-advanced/iit-kanpur-seat-matrix",
      "note": "IIT Kanpur JoSAA seat matrix 2025 (summary)"
+    },
+    {
+     "url": "https://www.iitk.ac.in/dosa/data/Fee-Structure-for-New-UG-for-2026-2027-1st-07-07-26.pdf",
+     "note": "Official scanned UG 2026–27 initial fee schedule, read using OCR."
+    },
+    {
+     "url": "https://www.iitk.ac.in/dosa/data/Fee-Structure-for-New-PG-December-Batch-2026-2027-2nd-30-11-26.pdf",
+     "note": "Official December 2026 PG fee schedule: regular and sponsored categories, deposits and mess establishment."
+    },
+    {
+     "url": "https://www.iitk.ac.in/financial-aid",
+     "note": "Official undated MCM conditions and pocket allowance."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "DBT",
     "GoI autonomous"
@@ -3869,7 +4147,22 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "UG Merit-cum-Means",
+     "amounts": [
+      {
+       "monthly": 1000,
+       "period": "Programme duration, subject to continuing eligibility"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Merit-based; CPI at least 6.5; parental annual income normally within ₹6 lakh. Full tuition waiver; alternative free basic mess plus ₹250 monthly allowance listed."
+    }
+   ],
+   "scholarshipNote": "Undated financial-aid page contains historical material: confirm current MCM call. No universal PG stipend inserted.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. Programme-specific sanctioned intake, current MCM notification, research fellowship rates and complete food charges remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "motilal-nehru-national-institute-of-technology-mnnit-allahab",
@@ -3887,8 +4180,8 @@
     "UG"
    ],
    "programmes": "B.Tech Biotechnology (listings also show Biotechnology and Biochemical Engineering; confirm current name)",
-   "fees": "Listing fees are inconsistent (one shows ₹19.58 lakh total); confirm in the institute’s fee notice",
-   "hostel": "Not yet verified",
+   "fees": "Revised 2026–27 B.Tech schedule, annual family income above ₹5 lakh: tuition ₹62,500 per semester; institute-plus-hostel total ₹99,700 semester one and ₹94,700 semester two. Mess charges not included unless separately listed.",
+   "hostel": "Yes — ₹12,000 hostel fee per semester in revised schedule; day scholars pay ₹12,000 less each semester. Not an all-inclusive hostel/mess price.",
    "website": "https://www.mnnit.ac.in",
    "rankings": {
     "NIRF": "2025: Engineering #62 (from public reports of the NIRF 2025 lists)"
@@ -3898,8 +4191,7 @@
    },
    "campuses": null,
    "seats": [
-    "B.Tech Biotechnology intake not found",
-    "B.Tech Biotechnology is on the JoSAA cut-off list; 2024 OPEN home-state opening–closing JEE Main ranks: 27,136–33,266"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -3919,10 +4211,18 @@
     {
      "url": "https://engineering.careers360.com/articles/nits-cutoff-for-btech-biotechnology",
      "note": "Careers360: NIT cut-off for B.Tech Biotechnology (JoSAA)"
+    },
+    {
+     "url": "https://mnnit.ac.in/images/newstories/2026/notices/IFS_AY_2026-27_Revised.pdf",
+     "note": "Official revised fee schedule effective 2026–27 and subsequent sessions."
+    },
+    {
+     "url": "https://mnnit.ac.in/announcements/394-archive-notice-board",
+     "note": "Institute Merit Scholarship notices located; financial terms not established."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-09 (checked against official brochures/notices and 2026 admission pages)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -3934,7 +4234,10 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "Official archive lists Institute Merit Scholarship notices but inspected index does not establish amount/full eligibility. PG/PhD assistantship rates unverified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. Programme intake, PG/PhD fees/fellowships, full category remission tables and mess charges remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "harcourt-butler-technical-university-hbtu-kanpur",
@@ -4155,8 +4458,8 @@
     "Masters"
    ],
    "programmes": "M.Sc Biotechnology (DBT-supported)",
-   "fees": "M.Sc: about ₹3,557 per year (Collegedekho)",
-   "hostel": "Not yet verified",
+   "fees": "2025–26 official GAT-B bulletin lists “FEE Rs. 2932” for M.Sc. Biotechnology and M.Sc. Molecular and Human Genetics, WITHOUT an established charging period beside the figure. Do not interpret ₹2,932 as annual or total-course fees. Bulletin refers to regular Institute of Science PG fees.",
+   "hostel": "Yes — official 2025–26 bulletin confirms university hostels (more than 72). Programme-specific allotment and current charges not established.",
    "website": "https://www.bhu.ac.in",
    "rankings": {
     "NIRF": "2025: Overall #10, University #6, Agriculture #4 (from public reports of the NIRF 2025 lists)"
@@ -4166,8 +4469,7 @@
    },
    "campuses": null,
    "seats": [
-    "M.Sc Biotechnology intake not extracted (sanctioned DBT seats are in the GAT-B list)",
-    "DBT-sanctioned M.Sc seats: 30 (GAT-B 2025–26 / 2026 participating lists)"
+    "2025–26 M.Sc. Biotechnology: 30; M.Sc. Molecular and Human Genetics: 30. Each four semesters/two years; newer intake not verified."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -4191,10 +4493,14 @@
     {
      "url": "https://m.collegedekho.com/articles/list-of-colleges-universities-accepting-gat-b-score",
      "note": "Collegedekho: colleges accepting GAT-B 2026 (DBT-supported seat list)"
+    },
+    {
+     "url": "https://bhu.ac.in/Images/files/BHU%20GAT-B%20Information%20Bulletin%202025.pdf",
+     "note": "Official 2025–26 programme bulletin: intake 30 each, fee ₹2,932 with period unspecified, stipend ₹5,000/month and university hostels."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "DBT"
    ],
@@ -4207,7 +4513,22 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DBT GAT-B Master’s studentship",
+     "amounts": [
+      {
+       "monthly": 5000,
+       "period": "Supported M.Sc. programme; paid-month count not specified in the bulletin"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Admitted students in the bulletin’s GAT-B M.Sc. Biotechnology or Molecular and Human Genetics programme."
+    }
+   ],
+   "scholarshipNote": "Official bulletin quotes ₹5,000/month for these admitted programmes. No PhD award or contingency amount verified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2025–26. Fee charging period, 2026–27 revisions, PhD details and hostel/mess tariff remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "babasaheb-bhimrao-ambedkar-university-bbau",
@@ -4288,8 +4609,8 @@
     "PhD"
    ],
    "programmes": "M.V.Sc Animal Biotechnology, Ph.D. Animal Biotechnology. The only UG is B.V.Sc & A.H. (24 seats), which is not a biotechnology degree",
-   "fees": "B.V.Sc first-year about ₹15,500 (listing); PG and PhD fees not found",
-   "hostel": "Not yet verified",
+   "fees": "2026–27 onwards M.V.Sc. General/OBC tuition ₹16,000/year, SC/ST exempt. Published totals including ₹12,000 annual hostel/water/electricity: General/OBC ₹55,500 first year, ₹37,200 second; SC/ST ₹30,800 / ₹18,500. PhD General/OBC tuition ₹20,000/year, SC/ST exempt. Published totals including utilities/hostel: General/OBC ₹70,000 / ₹38,700 / ₹43,700 years 1/2/3, ₹38,700 annually years 4–6; SC/ST ₹41,300 / ₹16,000 / ₹21,000, then ₹16,000. Proposed family/foreign hostel rates not treated as operative.",
+   "hostel": "Yes — boys and girls at Izatnagar: four boys’ hostels, one girls’ hostel and International Trainees Hostel. PG allotment is limited, merit-based and subject to availability; not a right. Do not assume Izatnagar arrangements apply at Mukteshwar.",
    "website": "https://www.ivri.nic.in",
    "rankings": {
     "NIRF": "2025: Agriculture #5 (from public reports of the NIRF 2025 lists)"
@@ -4300,8 +4621,7 @@
    },
    "campuses": "Main campus: Izatnagar, Bareilly. IVRI also has a campus at Hebbal, Bengaluru and a regional station in Kolkata; UG courses run only at Izatnagar.",
    "seats": [
-    "Izatnagar campus: Ph.D. Animal Biotechnology, 4 seats (2023 listing); M.V.Sc seats change each year with the ICAR notice",
-    "Other campuses: Bengaluru (Hebbal) and a Kolkata regional station; UG is only at Izatnagar"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -4330,10 +4650,26 @@
     {
      "url": "https://uni-admission.aglasem.com/delhi/iari/",
      "note": "Aglasem: IARI admission 2026 (no regular UG programme)"
+    },
+    {
+     "url": "https://ivri.nic.in/academics/MVScFee.aspx",
+     "note": "Official live M.V.Sc. fee table headed 2026–27 onwards; annual tuition, totals, category exemptions."
+    },
+    {
+     "url": "https://ivri.nic.in/academics/PhDFee.aspx",
+     "note": "Official live PhD 2026–27 onwards annual fees and totals; proposed special hostel rates excluded."
+    },
+    {
+     "url": "https://ivri.nic.in/academics/facilities.aspx",
+     "note": "Official four boys’/one girls’ hostel, merit and availability conditions."
+    },
+    {
+     "url": "https://ivri.nic.in/academics/Fellowships.aspx",
+     "note": "Institute scholarship eligibility confirmed; no monthly amount published."
     }
    ],
    "data_collected": "2026-10-22",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "ICAR"
    ],
@@ -4352,7 +4688,8 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. Current Animal Biotechnology programme seats, exact institute fellowship rates and operative special-hostel rates remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "gautam-buddha-university-gbu",
@@ -7939,8 +8276,8 @@
     "UG"
    ],
    "programmes": "M.Tech Biological Engineering (2 years); 5-year integrated dual degree B.Tech in Bioengineering with M.Tech in Biomedical Technology (listed by PW Live); Ph.D.",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "Domestic Biological Engineering Master’s/PhD fees not verified. International applicant fees must not be substituted for domestic rates.",
+   "hostel": "Yes — official FAQ confirms furnished air-conditioned hostel rooms and dining facilities. Current domestic tariff and allotment conditions unverified.",
    "website": "https://iitgn.ac.in",
    "rankings": {
     "NIRF": "2025: Engineering #16 (from public reports of the NIRF 2025 lists)"
@@ -7951,7 +8288,7 @@
    },
    "campuses": null,
    "seats": [
-    "Intake not found"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "general_pattern",
@@ -7973,10 +8310,26 @@
     {
      "url": "https://www.pw.live/gate/exams/gate-xl-benefits",
      "note": "PW Live: IIT programmes in biosciences and bioengineering"
+    },
+    {
+     "url": "https://iitgn.ac.in/admissions/mtech",
+     "note": "Official 2026–27 M.Tech admission page: ₹12,400 full-time scholarship; PGDIIT exclusion. Indexed official text read; direct access blocked."
+    },
+    {
+     "url": "https://iitgn.ac.in/academics/btech",
+     "note": "Official B.Tech list: direct-entry Biological Engineering is not listed."
+    },
+    {
+     "url": "https://bio.iitgn.ac.in/bio/mtech-program/",
+     "note": "Official M.Tech Biological Engineering programme."
+    },
+    {
+     "url": "https://iitgn.ac.in/prospective-students/faq.html",
+     "note": "Official hostel facilities FAQ."
     }
    ],
    "data_collected": "2026-10-24",
-   "last_checked": "2026-11-09 (checked against official brochures/notices and 2026 admission pages)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -8001,7 +8354,22 @@
      "others": [],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "Full-time M.Tech scholarship",
+     "amounts": [
+      {
+       "monthly": 12400,
+       "period": "Monthly; funded duration not specified in the paragraph"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Full-time M.Tech programmes including Biological Engineering; PGDIIT entrants explicitly receive no stipend/scholarship."
+    }
+   ],
+   "scholarshipNote": "2026–27 institute M.Tech page supports this rate. PhD support unverified. The official B.Tech list does not establish a direct-entry Biological Engineering degree; confirm the catalogue’s claimed UG option before relying on it.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. Domestic fees, sanctioned intake, claimed direct-entry bioengineering UG option, PhD rates and hostel tariff remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "sardarkrushinagar-dantiwada-agricultural-university-sdau",
@@ -9818,8 +10186,8 @@
     "PhD"
    ],
    "programmes": "B.Tech & M.Tech dual degree in Biological Engineering (department page); B.Tech Biotechnology listing; M.Tech Biotechnology; Ph.D.",
-   "fees": "B.Tech: about ₹8–10 lakh total (a university blog)",
-   "hostel": "Not yet verified",
+   "fees": "2026–27 new Indian UG entrants: tuition ₹1,00,000 per semester. Initial institute-fee total ₹1,41,402 for General/OBC/EWS with family income above ₹5 lakh includes one-time charges, refundable deposit and annual insurance. This is not an all-inclusive recurring-semester or whole-course cost; separate hostel/mess bills require confirmation.",
+   "hostel": "Yes — hostel provision is confirmed by the 2026–27 fee circular, which lists seat rent ₹7,500. Separate hostel/mess totals and allotment conditions were not verified.",
    "website": "https://biotech.iitm.ac.in",
    "rankings": {
     "NIRF": "2025: Overall #1, Engineering #1 (from public reports of the NIRF 2025 lists)"
@@ -9831,7 +10199,7 @@
    },
    "campuses": null,
    "seats": [
-    "Intake not found"
+    "M.Tech Bioprocess Engineering 2026–27: published choice-code seats BT1Y 12 and BT1N 8. These are distinct published codes, not UG or PhD intake."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -9852,10 +10220,22 @@
     {
      "url": "https://biotech.iitm.ac.in/admission.php",
      "note": "IIT Madras Department of Biotechnology: admission (official)"
+    },
+    {
+     "url": "https://fees.iitm.ac.in/assets/circular/fees_structure_2026_admission_ug_pg.pdf",
+     "note": "Official 4 May 2026 fee circular: tuition ₹1,00,000, initial total ₹1,41,402; official indexed text read, direct download blocked."
+    },
+    {
+     "url": "https://mtechadm.iitm.ac.in/pdfs/Table-1.pdf",
+     "note": "Official 2026–27 M.Tech table: Bioprocess Engineering BT1Y 12, BT1N 8."
+    },
+    {
+     "url": "https://www.iitm.ac.in/academics/academic-services/scholarships-and-financial-assistance",
+     "note": "Official undated scholarship page: ₹250 allowance, income ceiling ₹4.5 lakh and GPA 5.0."
     }
    ],
    "data_collected": "2026-10-24",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -9881,7 +10261,22 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "Institute SC/ST Scholarship",
+     "amounts": [
+      {
+       "monthly": 250,
+       "period": "Monthly pocket allowance; duration not specified on the undated page"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "SC/ST students with parental annual income not exceeding ₹4,50,000; renewal requires previous-semester GPA at least 5.0. Includes free messing over and above tuition exemption."
+    }
+   ],
+   "scholarshipNote": "Undated official scholarship page; confirm the current award call. No universal PG or PhD stipend is inferred.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. UG and PhD biotechnology intake, current PG/PhD fees, separate hostel/mess totals and current-cycle scholarship notification remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "alagappa-college-of-technology-anna-university-chennai",
@@ -11181,8 +11576,8 @@
     "UG"
    ],
    "programmes": "B.Sc Biotechnology (3 years)",
-   "fees": "B.Sc: about ₹4.12 lakh in total (Careers360)",
-   "hostel": "Yes (residential campus; confirm)",
+   "fees": "2026–27 Amritapuri B.Sc. (Hons.) Biotechnology: ₹75,000 tuition + ₹2,500 examination per semester payment; published totals ₹6,00,000 tuition + ₹20,000 exams over eight payments, refundable academic caution ₹5,000. M.Sc. Biotechnology: ₹82,000 tuition + ₹2,500 exams per payment; four-payment totals ₹3,28,000 + ₹10,000; academic caution ₹5,000. Accommodation additional; other programmes’ fees must not be inferred.",
+   "hostel": "Yes — current programme tables list six-month semester mess ₹23,500; rent shown as ₹15,000 + ₹4,000; note says ₹4,000 applies only in admission year, but collection frequency is unclear. Refundable hostel caution ₹7,000. Do not combine the older 2023 table with current rates.",
    "website": "https://www.amrita.edu",
    "rankings": {
     "NIRF": "2025: Overall #17 (from public reports of the NIRF 2025 lists)"
@@ -11192,7 +11587,7 @@
    },
    "campuses": null,
    "seats": [
-    "Intake not found"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -11208,10 +11603,22 @@
     {
      "url": "https://webfiles.amrita.edu/2026/04/btech-csap-hanbook-2026.pdf",
      "note": "Amrita B.Tech 2026 CSAP handbook (official)"
+    },
+    {
+     "url": "https://www.amrita.edu/program/bsc-honours-biotechnology/",
+     "note": "Official 2026–27 B.Sc. Biotechnology semester/payment totals and current hostel table."
+    },
+    {
+     "url": "https://www.amrita.edu/program/m-sc-biotechnology/",
+     "note": "Official M.Sc. Biotechnology 2026–27 fees; older 2023 accommodation table kept separate."
+    },
+    {
+     "url": "https://www.amrita.edu/program/ph-d-in-life-sciences/",
+     "note": "Conditional selected-programme scholarship advertising, not a verified Life Sciences award schedule."
     }
    ],
    "data_collected": "2026-10-24",
-   "last_checked": null,
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [],
    "entrance": {
     "ug": {
@@ -11222,7 +11629,10 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "PhD page markets ₹30,000–₹55,000 monthly scholarships only for selected programmes, without Life Sciences-specific progression/tenure. No guaranteed Life Sciences amount published here; women’s tuition waivers also need individual eligibility confirmation.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. Sanctioned intake, PhD fees/award schedule and precise admission-year hostel surcharge frequency remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "indian-institute-of-science-iisc-bengaluru",
@@ -11242,8 +11652,8 @@
     "PhD"
    ],
    "programmes": "B.S. (Research), M.Sc Life Sciences (new from 2022–23), Integrated Ph.D. in Biological Sciences (15–18 seats a year), M.Tech, Ph.D.",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "For General/EWS/OBC entrants from 2026–27, annual tuition / annual academic-fee total: BS Research ₹80,000 / ₹85,800; M.Sc. Life Sciences ₹16,000 / ₹1,06,800 (includes ₹85,000 bench fee); M.Tech ₹15,000 / ₹20,800; PhD ₹20,000 / ₹25,800; Integrated PhD initial two years ₹15,000 / ₹20,800. Refundable deposits and hostel charges are additional.",
+   "hostel": "Yes — 2026–27 circular: General-category monthly single room BS Research ₹600; Integrated PhD/PhD ₹975. Double room ₹300 and ₹488 respectively. Refundable hostel deposit ₹30,000. M.Sc. room category and mess charges require confirmation.",
    "website": "https://iisc.ac.in",
    "rankings": {
     "NIRF": "2025: Overall #2, University #1, Research #1 (from public reports of the NIRF 2025 lists)"
@@ -11255,8 +11665,7 @@
    },
    "campuses": null,
    "seats": [
-    "Integrated Ph.D. in Biological Sciences: about 15–18 students a year (Careers360 answer, older)",
-    "B.S. (Research): 125 seats including supernumerary (2026 admission guide)"
+    "M.Sc. Life Sciences: intake 40 on the official admissions page (undated; confirm the applicable cycle). Biology-specific BS, Integrated PhD and departmental PhD seats not verified."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -11286,10 +11695,22 @@
     {
      "url": "https://engineering.careers360.com/articles/iisc-bangalore-btech-admission-jee-mains-2025",
      "note": "Careers360: IISc BS admission details"
+    },
+    {
+     "url": "https://www.iisc.ac.in/wp-content/uploads/2026/04/Circular-Fee-Structure-AY-2026-27.pdf",
+     "note": "Official 2 April 2026 circular effective 1 August 2026: annual academic fees, deposits and monthly hostel charges."
+    },
+    {
+     "url": "https://www.iisc.ac.in/admissions/msc-programmes/",
+     "note": "Official Life Sciences page: intake 40 (undated)."
+    },
+    {
+     "url": "https://www.iisc.ac.in/admissions/fees-and-scholarships/",
+     "note": "Official scholarship rates, eligibility exclusions and funding duration."
     }
    ],
    "data_collected": "2026-10-24",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -11320,7 +11741,56 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "IISc-listed PhD fellowship",
+     "amounts": [
+      {
+       "monthly": 37000,
+       "period": "JRF stage; stage duration not specified on this page"
+      },
+      {
+       "monthly": 42000,
+       "period": "SRF stage; overall support maximum five years"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Eligible PhD students; funding agency and activation depend on mode of entry."
+    },
+    {
+     "scheme": "IISc-listed M.Tech / M.Tech Research scholarship",
+     "amounts": [
+      {
+       "monthly": 12400,
+       "period": "Maximum two years"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Eligible admitted students; M.Tech through CFTI mode is excluded from the general scholarship eligibility clause."
+    },
+    {
+     "scheme": "Integrated PhD scholarship/fellowship",
+     "amounts": [
+      {
+       "monthly": 16000,
+       "period": "Initial scholarship stage; transition timing not specified"
+      },
+      {
+       "monthly": 37000,
+       "period": "JRF stage"
+      },
+      {
+       "monthly": 42000,
+       "period": "SRF stage"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Eligible Integrated PhD students; funding and activation depend on entry route."
+    }
+   ],
+   "scholarshipNote": "Official general scholarship clause excludes M.Sc. and BS Research. Do not assign these research stipends to those programmes; external awards are separate.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. Biology-specific BS/Integrated PhD/PhD intake, annual research contingency and M.Sc. hostel category/mess charges remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "national-centre-for-biological-sciences-ncbs-tifr-bengaluru",
@@ -13018,8 +13488,8 @@
     "PhD"
    ],
    "programmes": "B.Tech Biotechnology and Biochemical Engineering (about 34 seats), M.Tech, M.Sc, Ph.D.",
-   "fees": "B.Tech: about ₹8.3 lakh in total (a Careers360 answer)",
-   "hostel": "Not yet verified",
+   "fees": "Current official programme fees not verified. Older third-party whole-programme estimates have been removed; consult the current institute fee notice.",
+   "hostel": "Residential facilities documented in the official 2019–20 UG manual only. Current hostel charges and allotment rules remain unverified.",
    "website": "https://www.iitkgp.ac.in",
    "rankings": {
     "NIRF": "2025: Overall #7 (from public reports of the NIRF 2025 lists)"
@@ -13031,7 +13501,7 @@
    },
    "campuses": null,
    "seats": [
-    "B.Tech Biotechnology and Biochemical Engineering: 70 seats including female supernumerary seats in the JoSAA 2025 matrix (PW Live); an older listing showed 34"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -13056,10 +13526,22 @@
     {
      "url": "https://www.pw.live/iit-jee/exams/iit-kharagpur-seat-matrix",
      "note": "PW Live: IIT Kharagpur JoSAA seat matrix 2025"
+    },
+    {
+     "url": "https://inductionprogram.iitkgp.ac.in/docs/UG_Guidelines2026.pdf",
+     "note": "2026 UG guidelines located; current numeric fee table inaccessible."
+    },
+    {
+     "url": "https://gateoffice.iitkgp.ac.in/jmp/d/docs/JMP_Brochure_2026_27.pdf",
+     "note": "2026–27 joint M.Tech/MCP–PhD brochure located; relevant tables unavailable."
+    },
+    {
+     "url": "https://erp.iitkgp.ac.in/UGAdmManual.pdf",
+     "note": "Official manual read, explicitly 2019–20; historical hostel evidence only."
     }
    ],
    "data_collected": "2026-10-24",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -13085,7 +13567,10 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "Historical official 2019–20 MCM terms are not presented as current scholarship amounts.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026 documents inaccessible; 2019–20 historical manual. Current UG/PG/PhD fees, seats, scholarships and hostel conditions could not be verified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "national-institute-of-technology-nit-durgapur",
@@ -13104,8 +13589,8 @@
     "UG"
    ],
    "programmes": "B.Tech Biotechnology (4 years)",
-   "fees": "B.Tech: about ₹5.5 lakh in total (a 2021 answer; may be out of date)",
-   "hostel": "Not yet verified",
+   "fees": "2025–26 schedule: B.Tech tuition ₹62,500 per semester before remission; listed totals ₹1,11,100 initially / ₹90,600 subsequently. General M.Sc. tuition ₹7,500, totals ₹56,100 / ₹35,600; regular M.Tech tuition ₹35,000, totals ₹83,600 / ₹63,100. Listed totals include hostel components, exclude mess. 2026–28 DBT Life Sciences initial advertisement quoted tentative ₹51,100; later July enrolment notice lists ₹56,100 GEN/OBC and ₹48,600 SC/ST/EWS under “Balance Fees”. These are different notices, not tuition-only or guaranteed individual bills.",
+   "hostel": "Yes — 2025–26 schedule: semester rent ₹10,000, establishment ₹1,500, initial refundable caution ₹5,000. 2026–28 Life Sciences notice requires residence in assigned hall; no family accommodation. Mess separate.",
    "website": "https://nitdgp.ac.in",
    "rankings": {
     "NIRF": "2025: Engineering #49 (from public reports of the NIRF 2025 lists)"
@@ -13115,8 +13600,7 @@
    },
    "campuses": null,
    "seats": [
-    "M.Sc Life Sciences (microbial / plant and animal biotechnology): 10 DBT-supported seats (GAT-B 2026 list)",
-    "B.Tech Biotechnology is on the JoSAA cut-off list; 2024 OPEN home-state opening–closing JEE Main ranks: 22,024–42,229"
+    "DBT M.Sc. Life Sciences 2026–28: 10 seats = UR 4, EWS 1, OBC-NCL 3, SC 1, ST 1."
    ],
    "eligibility": {
     "basis": "general_pattern",
@@ -13132,10 +13616,30 @@
     {
      "url": "https://engineering.careers360.com/articles/nits-cutoff-for-btech-biotechnology",
      "note": "Careers360: NIT cut-off for B.Tech Biotechnology (JoSAA)"
+    },
+    {
+     "url": "https://nitdgp.ac.in/uploads/24fc51210f2545ad98e62fb0036b206a.pdf",
+     "note": "Official 5 March 2025 UG fee order for 2025–26."
+    },
+    {
+     "url": "https://nitdgp.ac.in/uploads/bc493dd68fe70657165d8042c055fd90.pdf",
+     "note": "Official 2025–26 PG fees."
+    },
+    {
+     "url": "https://nitdgp.ac.in/uploads/DBT-MSC-LS-20261.pdf",
+     "note": "Official 2026–28 seats, residential conditions and tentative initial fee."
+    },
+    {
+     "url": "https://nitdgp.ac.in/uploads/Admission_Notice_2026_MTECH_MSC_First_Notice.pdf",
+     "note": "20 July 2026 later balance-fee notice; not tuition."
+    },
+    {
+     "url": "https://dbt.gov.in/storage/media/czPQAu0frI2VWMIAyS0PrSqIpXPQwxWGIEf9doGK.pdf",
+     "note": "Official GAT-B 2026 M.Sc. studentship and continuation conditions."
     }
    ],
    "data_collected": "2026-10-24",
-   "last_checked": "2026-11-09 (checked against official brochures/notices and 2026 admission pages)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -13147,7 +13651,22 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DBT GAT-B M.Sc. studentship",
+     "amounts": [
+      {
+       "monthly": 5000,
+       "period": "DBT-supported M.Sc. study; second-year continuation requires certified satisfactory progress"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "GAT-B-qualified Indian nationals admitted against DBT-supported M.Sc. Biotechnology or allied-sciences seats only; not every student or admission route."
+    }
+   ],
+   "scholarshipNote": "₹5,000/month only for GAT-B admitted DBT-supported Life Sciences seats, with satisfactory-progress continuation; no contingency amount asserted.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2025–26 general fees; 2026–28 DBT intake. UG/M.Tech/PhD intake, research support, final adjusted DBT bill and mess charges remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "maulana-abul-kalam-azad-university-of-technology-makaut",
@@ -13944,8 +14463,8 @@
     "Masters"
    ],
    "programmes": "B.Tech Biotechnology (listing; also biomedical engineering), M.Tech Biotechnology (2 years)",
-   "fees": "M.Tech: about ₹70,000 a year (Collegedekho)",
-   "hostel": "Not yet verified",
+   "fees": "2026–27 B.Tech tuition ₹62,500 per semester. Published residential totals ₹1,36,500 initially and ₹1,11,500 next semester include listed hostel/mess charges and initial deposits where applicable; not tuition-only figures.",
+   "hostel": "Yes — B.Tech schedule: semester hostel seat rent ₹5,000, hall establishment ₹5,000, mess advance ₹30,000. Allotment guarantee not verified.",
    "website": "https://nitrkl.ac.in",
    "rankings": {
     "NIRF": "2025: Overall #34, Engineering #13 (from public reports of the NIRF 2025 lists)"
@@ -13956,7 +14475,7 @@
    },
    "campuses": null,
    "seats": [
-    "B.Tech Biotechnology is on the JoSAA cut-off list; 2024 OPEN home-state opening–closing JEE Main ranks: 22,123–34,087"
+    "14 August 2026 self-financed M.Tech notice: Biotechnology 4 residual vacancies and Biomedical Engineering 2. These are provisional post-CCMT vacancies, NOT sanctioned intake. Current B.Tech/regular M.Tech/PhD intake remains unverified."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -13977,10 +14496,22 @@
     {
      "url": "https://engineering.careers360.com/articles/nits-cutoff-for-btech-biotechnology",
      "note": "Careers360: NIT cut-off for B.Tech Biotechnology (JoSAA)"
+    },
+    {
+     "url": "https://www.nitrkl.ac.in/docs/Announcement/14072026180430277.pdf",
+     "note": "Official B.Tech 2026–27 fee schedule."
+    },
+    {
+     "url": "https://www.nitrkl.ac.in/docs/Announcement/14082026172901790.pdf",
+     "note": "14 August 2026 provisional self-financed M.Tech vacancies, not intake."
+    },
+    {
+     "url": "https://www.nitrkl.ac.in/Student/Scholarships_Financial_Assistance/",
+     "note": "Official PMSS rates and restricted applicant categories."
     }
    ],
    "data_collected": "2026-10-24",
-   "last_checked": "2026-11-09 (checked against official brochures/notices and 2026 admission pages)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -13999,7 +14530,26 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "Prime Minister’s Scholarship Scheme — restricted categories",
+     "amounts": [
+      {
+       "monthly": 2500,
+       "period": "Boys; monthly rate paid annually"
+      },
+      {
+       "monthly": 3000,
+       "period": "Girls; monthly rate paid annually"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Institute page identifies specified Armed Forces widows and wards of deceased/ex-servicemen. Detailed government course/selection eligibility and tenure require separate confirmation."
+    }
+   ],
+   "scholarshipNote": "PMSS is restricted-category support, not a universal biotech stipend. Institute M.Tech/PhD fellowship rates unverified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. Sanctioned programme intake, regular PG/PhD fees, research fellowships and full PMSS eligibility remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "trident-academy-of-technology-bhubaneswar",
@@ -15343,8 +15893,8 @@
     "PhD"
    ],
    "programmes": "B.Tech Biotechnology and Bioinformatics; M.Tech Medical Biotechnology; Ph.D. Biotechnology",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "July–December 2026 new entrants: regular B.Tech tuition ₹1,00,000 per semester GEN/OBC, nil SC/ST/PH; initial grand total ₹1,68,993 / ₹68,993. Regular M.Tech tuition ₹12,000, initial hosteller total ₹86,583 / ₹74,583. Regular PhD tuition ₹10,000, initial hosteller total ₹84,583 / ₹74,583; day scholar ₹42,563 / ₹32,563. Totals include listed one-time charges and insurance. Self-sponsored M.Tech tuition separately ₹20,000 per credit (12-credit illustration ₹2,40,000).",
+   "hostel": "Yes — July 2026 cohort accommodation/utilities/maintenance ₹18,000 per semester. Listed mess charges UG ₹14,430 and PG/PhD ₹20,020 reflect different billed day counts. UG students expected to reside in hostels.",
    "website": "https://iith.ac.in",
    "rankings": {},
    "streams": {
@@ -15354,7 +15904,7 @@
    },
    "campuses": null,
    "seats": [
-    "B.Tech Biotechnology and Bioinformatics: 15 seats when launched (an older report); a recent OBC-NCL seat matrix lists 8 OBC seats for this branch, so the intake is larger now; confirm in the JoSAA 2026 matrix"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "general_pattern",
@@ -15375,7 +15925,7 @@
     },
     {
      "url": "https://iith.ac.in/assets/files/brochures/2026_july/pg/mtech_medical_biotech_brochure_2025.pdf",
-     "note": "IIT Hyderabad M.Tech Medical Biotechnology brochure 2026 (official)"
+     "note": "Heading says 2026 despite filename; regular support without numeric rate, self-sponsored exclusion."
     },
     {
      "url": "https://iith.ac.in/assets/files/brochures/jan_2026/phd/BT_PhD_Admissions_Jan_2026_Brochure.pdf",
@@ -15384,10 +15934,14 @@
     {
      "url": "https://iith.ac.in/assets/files/brochures/2026_july/phd/bt_phd_admissions_2026_july_iith.pdf",
      "note": "IIT Hyderabad BT PhD brochure July 2026 (official)"
+    },
+    {
+     "url": "https://www.iith.ac.in/academics/assets/files/fee/2026/jan-jun-2026/Fee_Structure_Jul-Dec2026Semester_15.05-1.pdf",
+     "note": "Official new July 2026 entrant fee schedule, pp.2–4."
     }
    ],
    "data_collected": "2026-10-24",
-   "last_checked": "2026-11-09 (checked against official brochures/notices and 2026 admission pages)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -15412,7 +15966,10 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "2026 Medical Biotechnology brochure confirms regular M.Tech support under MoE rules without quoting an amount. Self-sponsored entrants receive no financial assistance. Do not infer a numeric universal fellowship.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: July–December 2026 new entrants. Biotechnology UG/PG/PhD sanctioned intake, exact assistantship rates/tenure and income-remission implementation remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "national-institute-of-technology-nit-warangal",
@@ -15431,8 +15988,8 @@
     "Masters"
    ],
    "programmes": "B.Tech Biotechnology (listed), M.Tech",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "Historical 2024–25 schedule: UG OPEN/EWS/OBC semester tuition ₹62,500 + first-admission other fees ₹42,500 = ₹1,05,000 initially; SC/ST/PwD tuition nil. Income below ₹1 lakh tuition nil; ₹1–5 lakh semester tuition ₹20,833. Regular M.Tech OPEN/EWS/OBC tuition ₹35,000 + initial other fees ₹42,500 = ₹77,500; SC/ST/PwD total ₹42,500. Self-finance M.Tech ₹60,000 + ₹42,500 = ₹1,02,500. Not confirmed current-entry fees.",
+   "hostel": "Yes — undated UG admission table: initial first-year semester total ₹43,000 double room or ₹42,000 triple/four occupancy, including ₹15,000 admission caution and ₹12,000 adjustable mess advance. Not recurring rent or final food expenditure.",
    "website": "https://nitw.ac.in",
    "rankings": {
     "NIRF": "2025: Engineering #28 (from public reports of the NIRF 2025 lists)"
@@ -15442,7 +15999,7 @@
    },
    "campuses": null,
    "seats": [
-    "B.Tech Biotechnology is on the JoSAA cut-off list; 2024 OPEN home-state opening–closing JEE Main ranks: 26,936–35,793"
+    "Official undated department page: B.Tech Biotechnology intake capacity 80. Applicable admission year not stated; confirm current JoSAA matrix."
    ],
    "eligibility": {
     "basis": "general_pattern",
@@ -15458,10 +16015,22 @@
     {
      "url": "https://engineering.careers360.com/articles/nits-cutoff-for-btech-biotechnology",
      "note": "Careers360: NIT cut-off for B.Tech Biotechnology (JoSAA)"
+    },
+    {
+     "url": "https://nitw.ac.in/api/static/files/fee_2024_v1_2024-6-25-12-9-44.pdf",
+     "note": "Official 2024–25 UG/PG fee schedule."
+    },
+    {
+     "url": "https://www.nitw.ac.in/biotech/academic-programmes/",
+     "note": "Official undated department page: present B.Tech intake 80."
+    },
+    {
+     "url": "https://www.nitw.ac.in/admissions/ug-hostel-fee-structure/",
+     "note": "Official undated first-year hostel totals and deposits/advance."
     }
    ],
    "data_collected": "2026-10-24",
-   "last_checked": "2026-11-09 (checked against official brochures/notices and 2026 admission pages)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -15483,7 +16052,10 @@
       "gate"
      ]
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "Tuition remissions are fee reductions, not monthly scholarships. Exact PG/PhD assistantships not established.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2024–25 fees; undated department/hostel pages. Current-entry fees, cycle-specific intake, doctoral fees/fellowships and PG hostel rates remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "chaitanya-bharathi-institute-of-technology-cbit-hyderabad",
@@ -15851,8 +16423,8 @@
     "PhD"
    ],
    "programmes": "Ph.D. in modern biology through AcSIR",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "Applicable AcSIR academic fees for the admitted CCMB batch were not verified; consult the current admission/fee notice.",
+   "hostel": "Yes — official undated Abhigyan hostel page: 96 single rooms and 5 dorm units; all PhD scholars allotted single rooms with attached bathroom/kitchen/balcony. Dorms serve visitors. Current charges unverified.",
    "website": "https://www.ccmb.res.in",
    "rankings": {},
    "streams": {
@@ -15860,7 +16432,7 @@
    },
    "campuses": null,
    "seats": [
-    "Ph.D. January 2027 session: applications closed on 31 October 2026; intake not stated"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -15884,10 +16456,18 @@
     {
      "url": "https://ccmb.res.in/test-academic-page/",
      "note": "CCMB academic page (official): fellowship requirement"
+    },
+    {
+     "url": "http://www.ccmb.res.in/academics/",
+     "note": "Official academics page: accepted valid fellowship required; January 2027 notice read."
+    },
+    {
+     "url": "https://www.ccmb.res.in/support-facilities/students-hostel/",
+     "note": "Official hostel facilities and PhD single-room allotment description (undated)."
     }
    ],
    "data_collected": "2026-10-24",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "CSIR"
    ],
@@ -15902,7 +16482,10 @@
      ],
      "note": "Some seats may use the institute's own test or interview"
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "Valid accepted external fellowship is an absolute admission requirement; no CCMB-wide monthly stipend or contingency verified. Award-specific agency rules determine actual funding.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: January 2027 admission page; undated hostel facilities. Sanctioned seats, batch-specific academic fees, room/mess tariff and award-specific fellowship rates remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "bric-centre-for-dna-fingerprinting-and-diagnostics-cdfd-hyde",
@@ -16267,16 +16850,16 @@
     "UG"
    ],
    "programmes": "B.Tech Biotechnology (4 years)",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
-   "website": "https://www.careers360.com/colleges/list-of-biotechnology-engineering-colleges-in-india",
+   "fees": "2025–26 first-year B.Tech certificate: GEN/OBC/EWS institutional charges ₹87,100 odd semester and ₹65,400 even; SC/ST/PwD ₹24,600 and ₹2,900. Later-year figures are approximate, not guaranteed whole-programme fees.",
+   "hostel": "Yes — first-year odd semester 2025–26 total ₹33,600: accommodation ₹4,000, service ₹5,000, refundable hostel security ₹4,000, mess advance ₹14,600, mess admission ₹2,000, refundable mess security ₹4,000. Mess advance adjusted pro rata for stated August–December period.",
+   "website": "https://www.nitandhra.ac.in",
    "rankings": {},
    "streams": {
     "ug": "Biotechnology (B.Tech)"
    },
    "campuses": null,
    "seats": [
-    "B.Tech Biotechnology is on the JoSAA cut-off list; 2024 OPEN home-state opening–closing JEE Main ranks: 44,399–50,251"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "general_pattern",
@@ -16292,10 +16875,18 @@
     {
      "url": "https://engineering.careers360.com/articles/nits-cutoff-for-btech-biotechnology",
      "note": "Careers360: NIT cut-off for B.Tech Biotechnology (JoSAA)"
+    },
+    {
+     "url": "https://nitandhra.ac.in/main/Admissions/2025/UG/Fee%20Estimation%20Certificate-I%20Year%20B.Tech%20Students%20of%20A.Y.2025-26.pdf",
+     "note": "Official September 2025 first-year certificate; later-year estimates explicitly approximate."
+    },
+    {
+     "url": "https://nitandhra.ac.in/main/Announcements/2025/B.TECH%201st%20YEAR%20ODD%20SEM.%20HOSTEL%20FEE%20CIRCULAR.pdf",
+     "note": "Official 16 August 2025 odd-semester hostel/mess breakdown."
     }
    ],
    "data_collected": "2026-10-24",
-   "last_checked": "2026-11-09 (checked against official brochures/notices and 2026 admission pages)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "agency": [
     "GoI autonomous"
    ],
@@ -16307,7 +16898,10 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "GEN/OBC/EWS below ₹1 lakh family income: full tuition remission; ₹1–5 lakh: two-thirds. Certificate quotes semester remissions ₹62,500 / ₹41,667; pay initially then income-proof/committee refund. These are not monthly stipends.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2025–26 first-year UG cohort. Current biotech intake/fees, relevant PG availability, PhD support and even-semester hostel costs remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "jntua-college-of-engineering-kalikiri",
@@ -17050,8 +17644,8 @@
     "PhD"
    ],
    "programmes": "BS-MS (5-year dual degree) in Biological Sciences, Ph.D.",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "August 2026 entering BS-MS first semester total with hostel ₹83,393 Gen/OBC/KM/EWS or ₹32,047 SC/ST/PwBD. Tuition/studentship ₹51,346 for former, nil for latter. Includes one-time charges, refundable caution and annual insurance; not recurring every-semester or whole-course price.",
+   "hostel": "Yes — August–November 2026 hostel ₹5,200; separate one-time hostel admission ₹1,000. Joining total not an all-inclusive food/living bill.",
    "website": "https://www.iiseradmission.in",
    "rankings": {
     "NIRF": "2025: Overall #55, Research #35 (from public reports of the NIRF 2025 lists)"
@@ -17062,7 +17656,7 @@
    },
    "campuses": "Seven IISERs (Berhampur, Bhopal, Kolkata, Mohali, Pune, Thiruvananthapuram, Tirupati) share one joint admission process; seats and cut-offs differ by campus.",
    "seats": [
-    "BS-MS (IAT 2026 intake): 288 seats"
+    "Historical 2026 BS-MS seats: 288, recovered only from cached official admissions text; old page now unavailable. Not confirmed 2027 intake or biology-major quota."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -17091,10 +17685,30 @@
     {
      "url": "https://mystudycart.com/iat",
      "note": "IAT 2026 admission channels summary"
+    },
+    {
+     "url": "https://www.iiserpune.ac.in/storage/media-library/3773e73a-df4d-490a-8609-8ca73b6a6468.pdf",
+     "note": "Official scanned 6 July 2026 BS-MS entering-batch fee table, read by OCR."
+    },
+    {
+     "url": "https://www.dst.gov.in/offerings/schemes-and-services/details/inspire-scheme-ETM5YTMtQWa",
+     "note": "Official undated DST scheme: ₹60,000 annual scholarship + ₹20,000 mentorship; selection conditions."
+    },
+    {
+     "url": "https://online-inspire.gov.in/Content/SHEFAQs.pdf",
+     "note": "Official undated SHE FAQ: selection, renewal, research documentation and no concurrent scholarships."
+    },
+    {
+     "url": "https://www.iiseradmission.in/seat",
+     "note": "Current 2027 seat page says distribution will be updated; no campus-wise 2027 intake confirmed."
+    },
+    {
+     "url": "http://www.iiseradmission.in/pages/admission/seat.html",
+     "note": "Historical 2026 campus figures recovered from cached official text only; old URL now 404, not a live matrix."
     }
    ],
    "data_collected": "2026-10-27",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "ug": {
      "exams": [
@@ -17116,7 +17730,17 @@
      "others": [],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DST INSPIRE — Scholarship for Higher Education (SHE)",
+     "amounts": [],
+     "annualContingency": 0,
+     "eligibility": "Selected eligible basic/natural-science students may receive ₹60,000 annual scholarship plus ₹20,000 annual mentorship grant for qualifying summer research. Admission alone does not confer entitlement; applicable DST merit/subject/call conditions, academic renewal and institutional reports govern. Concurrent scholarships prohibited by the official FAQ. Mentorship is not contingency and no monthly-payment schedule is implied."
+    }
+   ],
+   "scholarshipNote": "INSPIRE is conditional external annual support, not a guaranteed campus monthly stipend. Scholarship/mentorship components are distinct; current campus/donor awards and next-call sanctions are incompletely verified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: Stated 2026 semester/AY schedule; 2026 seats cached only; undated INSPIRE rules. Campus-wise 2027 intake, new-cohort fees, current room-allotment/mess rules and other award schemes remain unverified. Historical cached seats are explicitly not live verified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "indian-institute-of-science-education-and-research-iiser-kol",
@@ -17136,8 +17760,8 @@
     "PhD"
    ],
    "programmes": "BS-MS (5-year dual degree) in Biological Sciences, Ph.D.",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "Spring 2026 AY 2025–26 EXISTING BS-MS students admitted 2025: semester tuition ₹48,901, academic subtotal ₹50,601; total including hostel-related/mess establishment ₹59,651. Cohort-dependent, not new-entrant 2027 fees.",
+   "hostel": "Yes — Spring 2026 semester seat rent ₹1,500, electricity/water ₹550, mess establishment ₹7,000; subtotal ₹9,050. Establishment is not the full food bill.",
    "website": "https://www.iiseradmission.in",
    "rankings": {
     "NIRF": "2025: Research #46 (from public reports of the NIRF 2025 lists)"
@@ -17148,7 +17772,7 @@
    },
    "campuses": "Seven IISERs (Berhampur, Bhopal, Kolkata, Mohali, Pune, Thiruvananthapuram, Tirupati) share one joint admission process; seats and cut-offs differ by campus.",
    "seats": [
-    "BS-MS (IAT 2026 intake): 280 seats plus 30 in the BS-MS in Computational and Data Sciences"
+    "Historical 2026 BS-MS seats: 280, recovered only from cached official admissions text; old page now unavailable. Not confirmed 2027 intake or biology-major quota. Separate 30 Computational and Data Sciences seats must not be added to a biology allocation."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -17177,10 +17801,30 @@
     {
      "url": "https://mystudycart.com/iat",
      "note": "IAT 2026 admission channels summary"
+    },
+    {
+     "url": "https://www.iiserkol.ac.in/media/filer_public/14/e7/14e77266-39e5-428d-a3c2-3963cc43b997/fees_existing_spring_2026.pdf",
+     "note": "Official scanned Spring 2026 existing-student fee table, read by OCR."
+    },
+    {
+     "url": "https://www.dst.gov.in/offerings/schemes-and-services/details/inspire-scheme-ETM5YTMtQWa",
+     "note": "Official undated DST scheme: ₹60,000 annual scholarship + ₹20,000 mentorship; selection conditions."
+    },
+    {
+     "url": "https://online-inspire.gov.in/Content/SHEFAQs.pdf",
+     "note": "Official undated SHE FAQ: selection, renewal, research documentation and no concurrent scholarships."
+    },
+    {
+     "url": "https://www.iiseradmission.in/seat",
+     "note": "Current 2027 seat page says distribution will be updated; no campus-wise 2027 intake confirmed."
+    },
+    {
+     "url": "http://www.iiseradmission.in/pages/admission/seat.html",
+     "note": "Historical 2026 campus figures recovered from cached official text only; old URL now 404, not a live matrix."
     }
    ],
    "data_collected": "2026-10-27",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "ug": {
      "exams": [
@@ -17202,7 +17846,17 @@
      "others": [],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DST INSPIRE — Scholarship for Higher Education (SHE)",
+     "amounts": [],
+     "annualContingency": 0,
+     "eligibility": "Selected eligible basic/natural-science students may receive ₹60,000 annual scholarship plus ₹20,000 annual mentorship grant for qualifying summer research. Admission alone does not confer entitlement; applicable DST merit/subject/call conditions, academic renewal and institutional reports govern. Concurrent scholarships prohibited by the official FAQ. Mentorship is not contingency and no monthly-payment schedule is implied."
+    }
+   ],
+   "scholarshipNote": "INSPIRE is conditional external annual support, not a guaranteed campus monthly stipend. Scholarship/mentorship components are distinct; current campus/donor awards and next-call sanctions are incompletely verified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: Stated 2026 semester/AY schedule; 2026 seats cached only; undated INSPIRE rules. Campus-wise 2027 intake, new-cohort fees, current room-allotment/mess rules and other award schemes remain unverified. Historical cached seats are explicitly not live verified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "indian-institute-of-science-education-and-research-iiser-moh",
@@ -17222,8 +17876,8 @@
     "PhD"
    ],
    "programmes": "BS-MS (5-year dual degree) in Biological Sciences, Ph.D.",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "AY 2026–27 BS-MS tuition ₹53,700 per semester, exempt SC/ST/PD. Listed totals: semester I ₹74,370; II ₹65,559; III/V/VII/IX ₹66,700; IV/VI/VIII/X ₹61,566. Applicable hostel/other charges included, mess excluded; one-time/annual/deferred charges mean totals vary.",
+   "hostel": "Yes — AY 2026–27 semester hostel rent ₹3,834, utilities ₹960; hostel admission ₹960 appears among annual charges. Mess excluded.",
    "website": "https://www.iiseradmission.in",
    "rankings": {
     "NIRF": "2025: Overall #70 (from public reports of the NIRF 2025 lists)"
@@ -17234,7 +17888,7 @@
    },
    "campuses": "Seven IISERs (Berhampur, Bhopal, Kolkata, Mohali, Pune, Thiruvananthapuram, Tirupati) share one joint admission process; seats and cut-offs differ by campus.",
    "seats": [
-    "BS-MS (IAT 2026 intake): 275 seats"
+    "Historical 2026 BS-MS seats: 275, recovered only from cached official admissions text; old page now unavailable. Not confirmed 2027 intake or biology-major quota."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -17263,10 +17917,34 @@
     {
      "url": "https://mystudycart.com/iat",
      "note": "IAT 2026 admission channels summary"
+    },
+    {
+     "url": "https://www.iisermohali.ac.in/files/archive/2026/deanoffice/FeeStructure2026-27/BS-MS_fee_structure_26-27.pdf",
+     "note": "Official AY 2026–27 BS-MS fee schedule."
+    },
+    {
+     "url": "https://www.dst.gov.in/offerings/schemes-and-services/details/inspire-scheme-ETM5YTMtQWa",
+     "note": "Official undated DST scheme: ₹60,000 annual scholarship + ₹20,000 mentorship; selection conditions."
+    },
+    {
+     "url": "https://online-inspire.gov.in/Content/SHEFAQs.pdf",
+     "note": "Official undated SHE FAQ: selection, renewal, research documentation and no concurrent scholarships."
+    },
+    {
+     "url": "https://www.iiseradmission.in/seat",
+     "note": "Current 2027 seat page says distribution will be updated; no campus-wise 2027 intake confirmed."
+    },
+    {
+     "url": "http://www.iiseradmission.in/pages/admission/seat.html",
+     "note": "Historical 2026 campus figures recovered from cached official text only; old URL now 404, not a live matrix."
+    },
+    {
+     "url": "https://www.iisermohali.ac.in/academics/iiser-mohali-merit-cum-means-mcm-scholarships",
+     "note": "Official MCM criteria approved 24 March 2023; formula and deductions, not a universal additive award."
     }
    ],
    "data_collected": "2026-10-27",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "ug": {
      "exams": [
@@ -17288,7 +17966,23 @@
      "others": [],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DST INSPIRE — Scholarship for Higher Education (SHE)",
+     "amounts": [],
+     "annualContingency": 0,
+     "eligibility": "Selected eligible basic/natural-science students may receive ₹60,000 annual scholarship plus ₹20,000 annual mentorship grant for qualifying summer research. Admission alone does not confer entitlement; applicable DST merit/subject/call conditions, academic renewal and institutional reports govern. Concurrent scholarships prohibited by the official FAQ. Mentorship is not contingency and no monthly-payment schedule is implied."
+    },
+    {
+     "scheme": "IISER Mohali Merit-cum-Means",
+     "amounts": [],
+     "annualContingency": 0,
+     "eligibility": "Official criteria approved 24 March 2023: BS-MS semesters III–X, SC/ST/PwD/OBC-NCL/EWS; CPI at least 7.0, or 6.5 SC/ST/PwD. Award formula is 50% of DST INSPIRE scholarship excluding mentorship, minus other government awards. Current call/individual sanction must be confirmed; no independently quoted fixed amount asserted."
+    }
+   ],
+   "scholarshipNote": "INSPIRE is conditional external annual support, not a guaranteed campus monthly stipend. Scholarship/mentorship components are distinct; current campus/donor awards and next-call sanctions are incompletely verified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: Stated 2026 semester/AY schedule; 2026 seats cached only; undated INSPIRE rules. Campus-wise 2027 intake, new-cohort fees, current room-allotment/mess rules and other award schemes remain unverified. Historical cached seats are explicitly not live verified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "indian-institute-of-science-education-and-research-iiser-bho",
@@ -17308,8 +18002,8 @@
     "PhD"
    ],
    "programmes": "BS-MS (5-year dual degree) in Biological Sciences, Ph.D.",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "AY 2026–27 Y26 BS-MS tuition ₹44,400 per semester, SC/ST/PwD waived; academic user charges ₹10,900 per semester. Hostellers add ₹7,500 hostel/dining-facility charges. Initial one-time charges ₹15,000 including refundable caution. Insurance/mess extra at actuals; tuition cohort-dependent.",
+   "hostel": "Yes — semester hostel licence ₹2,400 + dining/hostel establishment/operations ₹5,100. Not applicable to day scholars; monthly mess extra at actuals.",
    "website": "https://www.iiseradmission.in",
    "rankings": {},
    "streams": {
@@ -17318,7 +18012,7 @@
    },
    "campuses": "Seven IISERs (Berhampur, Bhopal, Kolkata, Mohali, Pune, Thiruvananthapuram, Tirupati) share one joint admission process; seats and cut-offs differ by campus.",
    "seats": [
-    "BS-MS (IAT 2026 intake): 300 seats (the BS and B.Tech seats at Bhopal and the BS Economics seats at Tirupati are separate)"
+    "Historical 2026 BS-MS seats: 300, recovered only from cached official admissions text; old page now unavailable. Not confirmed 2027 intake or biology-major quota."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -17347,10 +18041,30 @@
     {
      "url": "https://mystudycart.com/iat",
      "note": "IAT 2026 admission channels summary"
+    },
+    {
+     "url": "https://www.iiserb.ac.in/assets/off_academic_affairs/fee_structure/BS-MS-mtech.pdf",
+     "note": "Official AY 2026–27 BS-MS/M.Tech cohort-dependent fee schedule."
+    },
+    {
+     "url": "https://www.dst.gov.in/offerings/schemes-and-services/details/inspire-scheme-ETM5YTMtQWa",
+     "note": "Official undated DST scheme: ₹60,000 annual scholarship + ₹20,000 mentorship; selection conditions."
+    },
+    {
+     "url": "https://online-inspire.gov.in/Content/SHEFAQs.pdf",
+     "note": "Official undated SHE FAQ: selection, renewal, research documentation and no concurrent scholarships."
+    },
+    {
+     "url": "https://www.iiseradmission.in/seat",
+     "note": "Current 2027 seat page says distribution will be updated; no campus-wise 2027 intake confirmed."
+    },
+    {
+     "url": "http://www.iiseradmission.in/pages/admission/seat.html",
+     "note": "Historical 2026 campus figures recovered from cached official text only; old URL now 404, not a live matrix."
     }
    ],
    "data_collected": "2026-10-27",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "ug": {
      "exams": [
@@ -17372,7 +18086,17 @@
      "others": [],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DST INSPIRE — Scholarship for Higher Education (SHE)",
+     "amounts": [],
+     "annualContingency": 0,
+     "eligibility": "Selected eligible basic/natural-science students may receive ₹60,000 annual scholarship plus ₹20,000 annual mentorship grant for qualifying summer research. Admission alone does not confer entitlement; applicable DST merit/subject/call conditions, academic renewal and institutional reports govern. Concurrent scholarships prohibited by the official FAQ. Mentorship is not contingency and no monthly-payment schedule is implied."
+    }
+   ],
+   "scholarshipNote": "INSPIRE is conditional external annual support, not a guaranteed campus monthly stipend. Scholarship/mentorship components are distinct; current campus/donor awards and next-call sanctions are incompletely verified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: Stated 2026 semester/AY schedule; 2026 seats cached only; undated INSPIRE rules. Campus-wise 2027 intake, new-cohort fees, current room-allotment/mess rules and other award schemes remain unverified. Historical cached seats are explicitly not live verified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "indian-institute-of-science-education-and-research-iiser-thi",
@@ -17392,8 +18116,8 @@
     "PhD"
    ],
    "programmes": "BS-MS (5-year dual degree) in Biological Sciences, Ph.D.",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "Official 2026 BSMS-entry academic table: joining total ₹75,800 Gen/OBC or ₹22,000 SC/ST; tuition ₹53,800, SC/ST exempt. Listed admission/deposit/hostel components included; mess excluded. Not identical recurring-semester fees.",
+   "hostel": "Yes — BSMS 2026 table: rent ₹3,600, utilities ₹1,100, mess establishment ₹4,000; allotment/deposits separate. Varsha 2026 mess fee separately ₹20,170 for all batches, excluded from academic total.",
    "website": "https://www.iiseradmission.in",
    "rankings": {},
    "streams": {
@@ -17402,7 +18126,7 @@
    },
    "campuses": "Seven IISERs (Berhampur, Bhopal, Kolkata, Mohali, Pune, Thiruvananthapuram, Tirupati) share one joint admission process; seats and cut-offs differ by campus.",
    "seats": [
-    "BS-MS (IAT 2026 intake): 320 seats"
+    "Historical 2026 BS-MS seats: 320, recovered only from cached official admissions text; old page now unavailable. Not confirmed 2027 intake or biology-major quota."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -17431,10 +18155,30 @@
     {
      "url": "https://mystudycart.com/iat",
      "note": "IAT 2026 admission channels summary"
+    },
+    {
+     "url": "https://academics.iisertvm.ac.in/fees",
+     "note": "Official 2026 academic and separate Varsha mess-fee entries."
+    },
+    {
+     "url": "https://www.dst.gov.in/offerings/schemes-and-services/details/inspire-scheme-ETM5YTMtQWa",
+     "note": "Official undated DST scheme: ₹60,000 annual scholarship + ₹20,000 mentorship; selection conditions."
+    },
+    {
+     "url": "https://online-inspire.gov.in/Content/SHEFAQs.pdf",
+     "note": "Official undated SHE FAQ: selection, renewal, research documentation and no concurrent scholarships."
+    },
+    {
+     "url": "https://www.iiseradmission.in/seat",
+     "note": "Current 2027 seat page says distribution will be updated; no campus-wise 2027 intake confirmed."
+    },
+    {
+     "url": "http://www.iiseradmission.in/pages/admission/seat.html",
+     "note": "Historical 2026 campus figures recovered from cached official text only; old URL now 404, not a live matrix."
     }
    ],
    "data_collected": "2026-10-27",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "ug": {
      "exams": [
@@ -17456,7 +18200,17 @@
      "others": [],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DST INSPIRE — Scholarship for Higher Education (SHE)",
+     "amounts": [],
+     "annualContingency": 0,
+     "eligibility": "Selected eligible basic/natural-science students may receive ₹60,000 annual scholarship plus ₹20,000 annual mentorship grant for qualifying summer research. Admission alone does not confer entitlement; applicable DST merit/subject/call conditions, academic renewal and institutional reports govern. Concurrent scholarships prohibited by the official FAQ. Mentorship is not contingency and no monthly-payment schedule is implied."
+    }
+   ],
+   "scholarshipNote": "INSPIRE is conditional external annual support, not a guaranteed campus monthly stipend. Scholarship/mentorship components are distinct; current campus/donor awards and next-call sanctions are incompletely verified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: Stated 2026 semester/AY schedule; 2026 seats cached only; undated INSPIRE rules. Campus-wise 2027 intake, new-cohort fees, current room-allotment/mess rules and other award schemes remain unverified. Historical cached seats are explicitly not live verified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "indian-institute-of-science-education-and-research-iiser-tir",
@@ -17476,8 +18230,8 @@
     "PhD"
    ],
    "programmes": "BS-MS (5-year dual degree) in Biological Sciences, Ph.D.",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "August 2026 BS-MS semester I total ₹76,200 Gen/OBC/EWS/KM or ₹17,100 SC/ST/PD, plus insurance at actuals. Tuition ₹59,100 for former, nil latter. Joining charges/deposits/hostel included; not recurring semester price.",
+   "hostel": "Yes — August 2026 semester I hostel admission ₹500, semester rent ₹2,500, utilities ₹1,000, refundable hostel deposit ₹2,000. Food cost not established in this table.",
    "website": "https://www.iiseradmission.in",
    "rankings": {},
    "streams": {
@@ -17486,7 +18240,7 @@
    },
    "campuses": "Seven IISERs (Berhampur, Bhopal, Kolkata, Mohali, Pune, Thiruvananthapuram, Tirupati) share one joint admission process; seats and cut-offs differ by campus.",
    "seats": [
-    "BS-MS (IAT 2026 intake): 250 seats (the BS and B.Tech seats at Bhopal and the BS Economics seats at Tirupati are separate)"
+    "Historical 2026 BS-MS seats: 250, recovered only from cached official admissions text; old page now unavailable. Not confirmed 2027 intake or biology-major quota."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -17515,10 +18269,30 @@
     {
      "url": "https://mystudycart.com/iat",
      "note": "IAT 2026 admission channels summary"
+    },
+    {
+     "url": "https://www.iisertirupati.ac.in/wp-content/uploads/2026/07/AUG-2026-BS-MS-Sem-1.pdf",
+     "note": "Official scanned 13 July 2026 August BS-MS semester I fee table, read by OCR."
+    },
+    {
+     "url": "https://www.dst.gov.in/offerings/schemes-and-services/details/inspire-scheme-ETM5YTMtQWa",
+     "note": "Official undated DST scheme: ₹60,000 annual scholarship + ₹20,000 mentorship; selection conditions."
+    },
+    {
+     "url": "https://online-inspire.gov.in/Content/SHEFAQs.pdf",
+     "note": "Official undated SHE FAQ: selection, renewal, research documentation and no concurrent scholarships."
+    },
+    {
+     "url": "https://www.iiseradmission.in/seat",
+     "note": "Current 2027 seat page says distribution will be updated; no campus-wise 2027 intake confirmed."
+    },
+    {
+     "url": "http://www.iiseradmission.in/pages/admission/seat.html",
+     "note": "Historical 2026 campus figures recovered from cached official text only; old URL now 404, not a live matrix."
     }
    ],
    "data_collected": "2026-10-27",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "ug": {
      "exams": [
@@ -17540,7 +18314,17 @@
      "others": [],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DST INSPIRE — Scholarship for Higher Education (SHE)",
+     "amounts": [],
+     "annualContingency": 0,
+     "eligibility": "Selected eligible basic/natural-science students may receive ₹60,000 annual scholarship plus ₹20,000 annual mentorship grant for qualifying summer research. Admission alone does not confer entitlement; applicable DST merit/subject/call conditions, academic renewal and institutional reports govern. Concurrent scholarships prohibited by the official FAQ. Mentorship is not contingency and no monthly-payment schedule is implied."
+    }
+   ],
+   "scholarshipNote": "INSPIRE is conditional external annual support, not a guaranteed campus monthly stipend. Scholarship/mentorship components are distinct; current campus/donor awards and next-call sanctions are incompletely verified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: Stated 2026 semester/AY schedule; 2026 seats cached only; undated INSPIRE rules. Campus-wise 2027 intake, new-cohort fees, current room-allotment/mess rules and other award schemes remain unverified. Historical cached seats are explicitly not live verified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "indian-institute-of-science-education-and-research-iiser-ber",
@@ -17560,8 +18344,8 @@
     "PhD"
    ],
    "programmes": "BS-MS (5-year dual degree) in Biological Sciences, Ph.D.",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "AY 2026–27 BS-MS joining total ₹78,000 Gen/OBC/KM/EWS or ₹29,200 SC/ST/PwD; excludes insurance/mess at actuals. Tuition ₹48,800 per semester, SC/ST/PwD exempt. Joining total contains one-time charges/refundable caution, not every-semester fees.",
+   "hostel": "Yes — AY 2026–27 semester hostel rent ₹2,000, utilities/maintenance ₹2,200; one-time allotment ₹1,000. Mess and insurance extra at actuals.",
    "website": "https://www.iiseradmission.in",
    "rankings": {},
    "streams": {
@@ -17570,7 +18354,7 @@
    },
    "campuses": "Seven IISERs (Berhampur, Bhopal, Kolkata, Mohali, Pune, Thiruvananthapuram, Tirupati) share one joint admission process; seats and cut-offs differ by campus.",
    "seats": [
-    "BS-MS (IAT 2026 intake): 300 seats"
+    "Historical 2026 BS-MS seats: 300, recovered only from cached official admissions text; old page now unavailable. Not confirmed 2027 intake or biology-major quota."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -17599,10 +18383,30 @@
     {
      "url": "https://mystudycart.com/iat",
      "note": "IAT 2026 admission channels summary"
+    },
+    {
+     "url": "https://www.iiserbpr.ac.in/academics/files/BS_MS_2026_27_Fee_Structure.pdf",
+     "note": "Official scanned 7 May 2026 AY 2026–27 BS-MS fee table, read by OCR."
+    },
+    {
+     "url": "https://www.dst.gov.in/offerings/schemes-and-services/details/inspire-scheme-ETM5YTMtQWa",
+     "note": "Official undated DST scheme: ₹60,000 annual scholarship + ₹20,000 mentorship; selection conditions."
+    },
+    {
+     "url": "https://online-inspire.gov.in/Content/SHEFAQs.pdf",
+     "note": "Official undated SHE FAQ: selection, renewal, research documentation and no concurrent scholarships."
+    },
+    {
+     "url": "https://www.iiseradmission.in/seat",
+     "note": "Current 2027 seat page says distribution will be updated; no campus-wise 2027 intake confirmed."
+    },
+    {
+     "url": "http://www.iiseradmission.in/pages/admission/seat.html",
+     "note": "Historical 2026 campus figures recovered from cached official text only; old URL now 404, not a live matrix."
     }
    ],
    "data_collected": "2026-10-27",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "ug": {
      "exams": [
@@ -17624,7 +18428,17 @@
      "others": [],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DST INSPIRE — Scholarship for Higher Education (SHE)",
+     "amounts": [],
+     "annualContingency": 0,
+     "eligibility": "Selected eligible basic/natural-science students may receive ₹60,000 annual scholarship plus ₹20,000 annual mentorship grant for qualifying summer research. Admission alone does not confer entitlement; applicable DST merit/subject/call conditions, academic renewal and institutional reports govern. Concurrent scholarships prohibited by the official FAQ. Mentorship is not contingency and no monthly-payment schedule is implied."
+    }
+   ],
+   "scholarshipNote": "INSPIRE is conditional external annual support, not a guaranteed campus monthly stipend. Scholarship/mentorship components are distinct; current campus/donor awards and next-call sanctions are incompletely verified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: Stated 2026 semester/AY schedule; 2026 seats cached only; undated INSPIRE rules. Campus-wise 2027 intake, new-cohort fees, current room-allotment/mess rules and other award schemes remain unverified. Historical cached seats are explicitly not live verified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "icmr-national-institute-of-virology-niv-pune",
@@ -18009,8 +18823,8 @@
     "PhD"
    ],
    "programmes": "Ph.D. in life sciences, biological sciences and related areas",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "Integrated M.Sc.–PhD 2026–2028 prospectus: one-time admission ₹1,000 (SC/ST/DAP waived); refundable laboratory caution ₹12,000 and library/computer caution ₹3,000. Tuition ₹6,000 per semester, ₹3,000 SC/ST/DAP. Direct PhD fees not established by this integrated-programme table.",
+   "hostel": "Yes — integrated programme hostel seat rent ₹2,000/month, explicitly subject to availability. Direct PhD applicability not verified.",
    "website": "https://www.jcbose.ac.in",
    "rankings": {},
    "streams": {
@@ -18018,7 +18832,7 @@
    },
    "campuses": null,
    "seats": [
-    "Ph.D. Autumn 2026 (advertisement BI/JRF/06/2026-27): about 56 students in all, of whom about 25 in Biological Sciences and 18 in Chemical Sciences; applications close 20 November 2026 (as summarised by Karmasandhan)"
+    "Autumn 2026 direct PhD advertisement: estimated Biological Sciences intake 25. Chemical Sciences 18 and Physical Sciences 13 are separate, not additional life-science seats. Integrated Life Sciences intake unverified."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -18042,10 +18856,18 @@
     {
      "url": "https://www.biotecnika.org/2026/05/phd-admission-at-bose-institute/",
      "note": "BioTecNika: Bose Institute PhD admission 2026"
+    },
+    {
+     "url": "https://jcbose.ac.in/assets/uploads/96ebd5dcc2886e7816a823269969033a.pdf",
+     "note": "Official 2026–2028 integrated prospectus: fees, conditional ₹12,000 fellowship and ₹2,000/month hostel."
+    },
+    {
+     "url": "http://resources.jcbose.ac.in/uploads/ADVT/26/p_15.pdf",
+     "note": "Official Autumn 2026 PhD advertisement BI/JRF/06/2026–27: estimated Biological Sciences 25."
     }
    ],
    "data_collected": "2026-10-27",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "phd": {
      "exams": [],
@@ -18054,7 +18876,22 @@
      ],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "Integrated M.Sc.–PhD M.Sc.-phase fellowship",
+     "amounts": [
+      {
+       "monthly": 12000,
+       "period": "First two years, M.Sc. phase"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "Initially integrated-programme M.Sc. students; continuation requires at least B+ previous-semester SGPA, no F paper and at least 80% attendance."
+    }
+   ],
+   "scholarshipNote": "₹12,000/month supported by 2026–2028 prospectus. PhD national fellowship expected; possible institute award rate not verified.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: Integrated 2026–2028; direct PhD Autumn 2026. Integrated intake, direct PhD fees/hostel and exact PhD fellowship/contingency remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "institute-of-nano-science-and-technology-inst-mohali",
@@ -18257,8 +19094,8 @@
     "UG"
    ],
    "programmes": "B.Tech Biotechnology (4 years)",
-   "fees": "B.Tech: about ₹12.3 lakh in total (Collegedunia list)",
-   "hostel": "Not yet verified",
+   "fees": "Historical 2024–25 B.Tech admitted cohort: annual tuition ₹1,25,000 for GEN/OBC/EWS income above ₹5 lakh, in two semester instalments; ₹41,667 annual tuition for ₹1–5 lakh income; nil below ₹1 lakh or SC/ST/PwD. One-time admission total ₹53,000 includes ₹20,000 caution. Not an all-inclusive annual bill or a confirmed 2026/2027 fee.",
+   "hostel": "Hostel provision confirmed in an official winter 2024–25 notice. Its ₹9,000 semester seat-rent examples concern specified cohorts/ICCR students; do not treat them as the current all-student hostel-and-mess price.",
    "website": "https://nitc.ac.in",
    "rankings": {
     "NIRF": "2025: Engineering #21 (from public reports of the NIRF 2025 lists)"
@@ -18268,7 +19105,7 @@
    },
    "campuses": null,
    "seats": [
-    "B.Tech Biotechnology is on the JoSAA cut-off list; 2024 OPEN home-state opening–closing JEE Main ranks: 13,404–28,517"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "general_pattern",
@@ -18284,10 +19121,22 @@
     {
      "url": "https://engineering.careers360.com/articles/nits-cutoff-for-btech-biotechnology",
      "note": "Careers360: NIT cut-off for B.Tech Biotechnology (JoSAA)"
+    },
+    {
+     "url": "https://nitc.ac.in/imgserver/uploads/attachments/btech--b-arch-fee-structure-for-2024---25-admissions_9cf1e0f9-905f-4a74-9106-45f58293ae43_0.pdf",
+     "note": "Official 2024–25 admitted-cohort annual fee schedule and income remissions."
+    },
+    {
+     "url": "https://nitc.ac.in/imgserver/uploads/attachments/academic-fee-payment-for-winter-semester-2024-25_423fa93e-ea74-43e6-b2d4-e2a306d3a929_0.pdf",
+     "note": "Historical specified-cohort hostel rent; not a current universal quotation."
+    },
+    {
+     "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__b62c3e94-0af4-4644-be36-18b592e944a8_.pdf",
+     "note": "2025–26 self-sponsored Bioengineering notice excludes financial aid."
     }
    ],
    "data_collected": "2026-10-27",
-   "last_checked": "2026-11-09 (checked against official brochures/notices and 2026 admission pages)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "ug": {
      "exams": [
@@ -18296,7 +19145,10 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "Verified historical tuition remission is not a monthly scholarship. Separate 2025–26 self-sponsored M.Tech Bioengineering notice excludes stipend/financial aid; this does not apply automatically to regular GATE admissions.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2024–25 UG cohort; 2025–26 self-sponsored PG notice. Current programme intake/fees, new-entrant hostel/mess costs and exact cash scholarship rates remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "rajiv-gandhi-centre-for-biotechnology-rgcb-thiruvananthapura",
@@ -18583,7 +19435,7 @@
     "Masters"
    ],
    "programmes": "M.Sc Biotechnology (DBT-supported, via GAT-B)",
-   "fees": "Not yet verified",
+   "fees": "Historical Spring 2026 AY 2025–26 schedule for EXISTING M.Sc. batches 2023–2025: semester academic fees ₹11,300 UR/EWS/OBC or ₹6,300 SC/ST/PwD. Official indexed table evidence; direct extraction unsuccessful. Not tuition-only or verified NEW 2026–27 admission totals.",
    "hostel": "Not yet verified",
    "website": "https://iiti.ac.in",
    "rankings": {
@@ -18594,10 +19446,7 @@
    },
    "campuses": null,
    "seats": [
-    "Intake in the GAT-B participating-institution lists (not extracted)",
-    "DBT-sanctioned M.Sc seats: 10 (GAT-B 2025–26 / 2026 participating lists)",
-    "DBT-supported seats for 2026 (GAT-B list, via Collegedekho): 10",
-    "M.Sc Biotechnology (code 2204): 15 seats for 2026–27 through the JAM BT paper (General 7 incl. PwD, EWS 2, OBC 4, SC 2, ST 1 per the PW matrix)"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -18625,10 +19474,22 @@
     {
      "url": "https://www.sciastra.com/blogs/iit-jam-eligibility-criteria",
      "note": "SciAstra: IIT JAM 2026 eligibility by programme"
+    },
+    {
+     "url": "https://academic.iiti.ac.in/mtech_new/2026/Advt-GATB%202026.pdf",
+     "note": "Official GAT-B 2026 programme notice: ₹5,000/month fellowship and degree/marks eligibility."
+    },
+    {
+     "url": "https://academic.iiti.ac.in/Admission/2026/fee_notice_2026_spring.pdf",
+     "note": "Official indexed Spring 2026 existing M.Sc. cohort fee table; direct extraction unsuccessful."
+    },
+    {
+     "url": "https://dbt.gov.in/storage/media/czPQAu0frI2VWMIAyS0PrSqIpXPQwxWGIEf9doGK.pdf",
+     "note": "Official second-year satisfactory-progress condition."
     }
    ],
    "data_collected": "2026-10-27",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "masters": {
      "exams": [
@@ -18638,7 +19499,22 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [
+    {
+     "scheme": "DBT GAT-B M.Sc. studentship",
+     "amounts": [
+      {
+       "monthly": 5000,
+       "period": "DBT-supported M.Sc. study; second-year continuation requires certified satisfactory progress"
+      }
+     ],
+     "annualContingency": 0,
+     "eligibility": "GAT-B-qualified Indian nationals admitted against DBT-supported M.Sc. Biotechnology or allied-sciences seats only; not every student or admission route."
+    }
+   ],
+   "scholarshipNote": "Official 2026 DBT-sponsored M.Sc. Biotechnology admission notice quotes ₹5,000/month; satisfactory-progress continuation under DBT rules. Do not extend automatically to separate JAM intake.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026 GAT-B notice; Spring 2026 existing-cohort fees. Current sanctioned seats/JAM-GAT-B split, new-entry fees, hostel provision/tariff and PhD funding remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "guru-ghasidas-vishwavidyalaya-bilaspur",
@@ -20017,8 +20893,8 @@
     "PhD"
    ],
    "programmes": "Ph.D. (degree awarded by JNU or RCB)",
-   "fees": "Not yet verified",
-   "hostel": "Not yet verified",
+   "fees": "Current academic tuition and recurring fees not verified. The 2026–27 PhD notice’s ₹600/₹300 figures are APPLICATION fees, not tuition.",
+   "hostel": "Yes — 2026–27 Monsoon PhD advertisement says shared hostel accommodation will be provided to all admitted students on the residential campus.",
    "website": "https://nii.res.in",
    "rankings": {},
    "streams": {
@@ -20026,7 +20902,7 @@
    },
    "campuses": null,
    "seats": [
-    "Ph.D. 2026–27 Monsoon Session: applications ran 10–30 April 2026 and interview lists came on 11 May 2026; the intake is in the official advertisement (not extracted). The next winter-session call is expected in the second half of the year"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -20049,7 +20925,7 @@
     },
     {
      "url": "https://www.nii.res.in/sites/default/files/2026-04/BRIC-NII_PhD%20Advertisement%202026-27%20%28Monsoon%29_English.pdf",
-     "note": "BRIC-NII Ph.D. advertisement 2026-27 Monsoon (official)"
+     "note": "Official Monsoon 2026–27 PhD notice: own five-year fellowship required, shared hostel for all admits."
     },
     {
      "url": "https://www.nii.res.in/en/doctoral-programme",
@@ -20057,7 +20933,7 @@
     }
    ],
    "data_collected": "2026-10-27",
-   "last_checked": "2026-11-03 (checked against 2026 admission pages and notices)",
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "phd": {
      "exams": [],
@@ -20066,7 +20942,10 @@
      ],
      "note": "Institute's own entrance test or interview"
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "Requires a valid government-recognised doctoral fellowship tenable for five years; activate the accepted external JRF immediately after joining. No NII-wide numeric monthly stipend/contingency is established.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: 2026–27. Session-specific seats, academic/hostel/mess charges and actual funding-award monthly rates remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "csir-institute-of-genomics-and-integrative-biology-igib-delh",
@@ -20246,8 +21125,8 @@
     "PhD"
    ],
    "programmes": "B.Tech Biosciences and Bioengineering, M.Tech Biotechnology, M.Sc, Ph.D. Biosciences and Bioengineering",
-   "fees": "Ph.D.: tuition about ₹91,000 a year (PhDportal listing)",
-   "hostel": "Not yet verified",
+   "fees": "Live official regular-category schedule (undated): semester tuition B.Tech ₹1,00,000; M.Tech ₹15,000; PhD ₹15,000. Initial General/EWS/OBC totals: ₹1,66,000 / ₹81,000 / ₹94,402 respectively. These are admission-time totals, not annual tuition. SC/ST/PwD have no tuition fee.",
+   "hostel": "Yes — live fee page lists semester hostel rent ₹2,000, maintenance ₹3,500, electricity/water ₹3,500, hostel fund ₹2,200 and adjustable mess advance ₹22,000. One-time hostel caution ₹4,000; admission/establishment ₹2,900.",
    "website": "https://www.iitg.ac.in/bio",
    "rankings": {
     "NIRF": "2025: Overall #11, Engineering #8 (from public reports of the NIRF 2025 lists)"
@@ -20259,7 +21138,7 @@
    },
    "campuses": null,
    "seats": [
-    "Intake not found"
+    "Current programme-specific sanctioned intake was not verified in this review. Consult the official admission seat matrix; older catalogue estimates and closing ranks are not confirmed seat counts."
    ],
    "eligibility": {
     "basis": "sourced",
@@ -20285,10 +21164,18 @@
     {
      "url": "https://www.pw.live/gate/exams/gate-xl-benefits",
      "note": "PW Live: IIT programmes in biosciences and bioengineering"
+    },
+    {
+     "url": "https://www.iitg.ac.in/acad/admission/imp_info/fee.php",
+     "note": "Official live regular-category fee table; no explicit academic-year label."
+    },
+    {
+     "url": "https://www.iitg.ac.in/biotech/",
+     "note": "Official department confirms B.Tech, M.Tech and PhD programmes."
     }
    ],
    "data_collected": "2026-10-28",
-   "last_checked": null,
+   "last_checked": "2026-12-20 (student-support source review; see field-specific cycles and unverified items)",
    "entrance": {
     "ug": {
      "exams": [
@@ -20314,7 +21201,10 @@
      "others": [],
      "note": ""
     }
-   }
+   },
+   "scholarships": [],
+   "scholarshipNote": "Current exact scholarship amounts not verified; no generic national default applied.",
+   "studentSupportReview": "Official-source review: 19–20 December 2026. Source cycle: Live undated fee/department pages. Explicit fee-cycle label, programme intake and scholarship amount/conditions remain unverified. Amounts apply only to the stated programme, category and period; historical schedules are not confirmed 2027-entry prices. Scholarship information is not an exhaustive list and admission does not guarantee an award."
   },
   {
    "id": "national-institute-of-technology-nit-agartala",
