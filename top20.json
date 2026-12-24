@@ -14,7 +14,7 @@
   "NIRF ranks come from public reports of the NIRF 2025 lists; aggregator sites disagree on a few NIT ranks, so the figures used are the ones repeated by most sources. IIT Kharagpur and IIT Roorkee are both entered as overall #7 because overall ranks 6 and 7 were not clearly assigned. NIRF ranks for NIT Tiruchirappalli and NIT Surathkal are not used because those institutes are not in our data yet.",
   "Ties are broken alphabetically. An institute not ranked by NIRF uses a low default standing score."
  ],
- "generated": "2026-12-18",
+ "generated": "2026-12-20",
  "ug": [
   {
    "id": "indian-institute-of-technology-iit-madras",
@@ -27,12 +27,12 @@
    ],
    "search": "Indian Institute of Technology (IIT) Madras",
    "unranked": false,
-   "score": 95.0,
+   "score": 98.0,
    "parts": {
     "national_standing": 100,
     "institution_status": 100,
     "programme_strength": 100,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #1, Engineering #1; institute of national importance or a national research institute; UG admission through JEE Advanced or the IISER aptitude test",
@@ -50,12 +50,12 @@
    ],
    "search": "Indian Institute of Science (IISc), Bengaluru",
    "unranked": false,
-   "score": 92.3,
+   "score": 95.3,
    "parts": {
     "national_standing": 92,
     "institution_status": 100,
     "programme_strength": 100,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #2, University #1, Research #1; institute of national importance or a national research institute; UG admission through JEE Advanced or the IISER aptitude test",
@@ -86,6 +86,53 @@
    "tie": false
   },
   {
+   "id": "icar-national-dairy-research-institute-ndri",
+   "name": "ICAR–National Dairy Research Institute (NDRI)",
+   "state": "Haryana",
+   "city": "Karnal",
+   "ownership": "Central Government",
+   "agencies": [
+    "ICAR"
+   ],
+   "search": "ICAR–National Dairy Research Institute (NDRI)",
+   "unranked": false,
+   "score": 89.7,
+   "parts": {
+    "national_standing": 79,
+    "institution_status": 100,
+    "programme_strength": 85,
+    "support": 100,
+    "data_confidence": 100
+   },
+   "why": "NIRF 2025 Agriculture #2; institute of national importance or a national research institute; UG admission through a national or state common test",
+   "rank": 4,
+   "tie": false
+  },
+  {
+   "id": "indian-institute-of-technology-iit-kanpur",
+   "name": "Indian Institute of Technology (IIT) Kanpur",
+   "state": "Uttar Pradesh",
+   "city": "Kanpur",
+   "ownership": "Central Government",
+   "agencies": [
+    "DBT",
+    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+   ],
+   "search": "Indian Institute of Technology (IIT) Kanpur",
+   "unranked": false,
+   "score": 89.4,
+   "parts": {
+    "national_standing": 70,
+    "institution_status": 100,
+    "programme_strength": 100,
+    "support": 100,
+    "data_confidence": 100
+   },
+   "why": "NIRF 2025 Overall #5; institute of national importance or a national research institute; UG admission through JEE Advanced or the IISER aptitude test",
+   "rank": 5,
+   "tie": false
+  },
+  {
    "id": "indian-institute-of-technology-iit-roorkee",
    "name": "Indian Institute of Technology (IIT) Roorkee",
    "state": "Uttarakhand",
@@ -105,53 +152,6 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #7, Engineering #6; institute of national importance or a national research institute; UG admission through JEE Advanced or the IISER aptitude test",
-   "rank": 4,
-   "tie": false
-  },
-  {
-   "id": "icar-national-dairy-research-institute-ndri",
-   "name": "ICAR–National Dairy Research Institute (NDRI)",
-   "state": "Haryana",
-   "city": "Karnal",
-   "ownership": "Central Government",
-   "agencies": [
-    "ICAR"
-   ],
-   "search": "ICAR–National Dairy Research Institute (NDRI)",
-   "unranked": false,
-   "score": 86.7,
-   "parts": {
-    "national_standing": 79,
-    "institution_status": 100,
-    "programme_strength": 85,
-    "support": 70,
-    "data_confidence": 100
-   },
-   "why": "NIRF 2025 Agriculture #2; institute of national importance or a national research institute; UG admission through a national or state common test",
-   "rank": 5,
-   "tie": false
-  },
-  {
-   "id": "indian-institute-of-technology-iit-kanpur",
-   "name": "Indian Institute of Technology (IIT) Kanpur",
-   "state": "Uttar Pradesh",
-   "city": "Kanpur",
-   "ownership": "Central Government",
-   "agencies": [
-    "DBT",
-    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
-   ],
-   "search": "Indian Institute of Technology (IIT) Kanpur",
-   "unranked": false,
-   "score": 86.4,
-   "parts": {
-    "national_standing": 70,
-    "institution_status": 100,
-    "programme_strength": 100,
-    "support": 70,
-    "data_confidence": 100
-   },
-   "why": "NIRF 2025 Overall #5; institute of national importance or a national research institute; UG admission through JEE Advanced or the IISER aptitude test",
    "rank": 6,
    "tie": false
   },
@@ -212,12 +212,12 @@
    ],
    "search": "Indian Institute of Technology (IIT) Guwahati",
    "unranked": false,
-   "score": 78.2,
+   "score": 81.2,
    "parts": {
     "national_standing": 55,
     "institution_status": 100,
     "programme_strength": 100,
-    "support": 70,
+    "support": 100,
     "data_confidence": 70
    },
    "why": "NIRF 2025 Overall #11, Engineering #8; institute of national importance or a national research institute; UG admission through JEE Advanced or the IISER aptitude test",
@@ -235,12 +235,12 @@
    ],
    "search": "Indian Institute of Technology (IIT) Gandhinagar",
    "unranked": false,
-   "score": 74.0,
+   "score": 77.0,
    "parts": {
     "national_standing": 40,
     "institution_status": 100,
     "programme_strength": 100,
-    "support": 70,
+    "support": 100,
     "data_confidence": 80
    },
    "why": "NIRF 2025 Engineering #16; institute of national importance or a national research institute; UG admission through JEE Advanced or the IISER aptitude test",
@@ -258,12 +258,12 @@
    ],
    "search": "National Institute of Technology (NIT) Rourkela",
    "unranked": false,
-   "score": 72.4,
+   "score": 75.4,
    "parts": {
     "national_standing": 44,
     "institution_status": 100,
     "programme_strength": 85,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #34, Engineering #13; institute of national importance or a national research institute; UG admission through a national or state common test",
@@ -282,12 +282,12 @@
    ],
    "search": "Punjab Agricultural University (PAU)",
    "unranked": false,
-   "score": 69.3,
+   "score": 72.3,
    "parts": {
     "national_standing": 72,
     "institution_status": 65,
     "programme_strength": 65,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Agriculture #3, Overall #81; state or UT public institution; UG programme with an institute-level route",
@@ -305,16 +305,62 @@
    ],
    "search": "IISER",
    "unranked": false,
-   "score": 68.8,
+   "score": 71.8,
    "parts": {
     "national_standing": 25,
     "institution_status": 100,
     "programme_strength": 100,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #55, Research #35; institute of national importance or a national research institute; UG admission through JEE Advanced or the IISER aptitude test",
    "rank": 13,
+   "tie": false
+  },
+  {
+   "id": "indian-institute-of-technology-iit-hyderabad",
+   "name": "Indian Institute of Technology (IIT) Hyderabad",
+   "state": "Telangana",
+   "city": "Hyderabad (Kandi)",
+   "ownership": "Central Government",
+   "agencies": [
+    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+   ],
+   "search": "Indian Institute of Technology (IIT) Hyderabad",
+   "unranked": true,
+   "score": 70.0,
+   "parts": {
+    "national_standing": 20,
+    "institution_status": 100,
+    "programme_strength": 100,
+    "support": 100,
+    "data_confidence": 80
+   },
+   "why": "no published NIRF rank found; institute of national importance or a national research institute; UG admission through JEE Advanced or the IISER aptitude test",
+   "rank": 14,
+   "tie": false
+  },
+  {
+   "id": "national-institute-of-technology-nit-warangal",
+   "name": "National Institute of Technology (NIT) Warangal",
+   "state": "Telangana",
+   "city": "Warangal",
+   "ownership": "Central Government",
+   "agencies": [
+    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+   ],
+   "search": "National Institute of Technology (NIT) Warangal",
+   "unranked": false,
+   "score": 68.3,
+   "parts": {
+    "national_standing": 29,
+    "institution_status": 100,
+    "programme_strength": 85,
+    "support": 80,
+    "data_confidence": 80
+   },
+   "why": "NIRF 2025 Engineering #28; institute of national importance or a national research institute; UG admission through a national or state common test",
+   "rank": 15,
    "tie": false
   },
   {
@@ -337,30 +383,7 @@
     "data_confidence": 80
    },
    "why": "NIRF 2025 Engineering #21; institute of national importance or a national research institute; UG admission through a national or state common test",
-   "rank": 14,
-   "tie": false
-  },
-  {
-   "id": "indian-institute-of-technology-iit-hyderabad",
-   "name": "Indian Institute of Technology (IIT) Hyderabad",
-   "state": "Telangana",
-   "city": "Hyderabad (Kandi)",
-   "ownership": "Central Government",
-   "agencies": [
-    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
-   ],
-   "search": "Indian Institute of Technology (IIT) Hyderabad",
-   "unranked": true,
-   "score": 67.0,
-   "parts": {
-    "national_standing": 20,
-    "institution_status": 100,
-    "programme_strength": 100,
-    "support": 70,
-    "data_confidence": 80
-   },
-   "why": "no published NIRF rank found; institute of national importance or a national research institute; UG admission through JEE Advanced or the IISER aptitude test",
-   "rank": 15,
+   "rank": 16,
    "tie": false
   },
   {
@@ -381,29 +404,6 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #17, University #7; private or deemed university; UG admission through a national or state common test",
-   "rank": 16,
-   "tie": false
-  },
-  {
-   "id": "national-institute-of-technology-nit-warangal",
-   "name": "National Institute of Technology (NIT) Warangal",
-   "state": "Telangana",
-   "city": "Warangal",
-   "ownership": "Central Government",
-   "agencies": [
-    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
-   ],
-   "search": "National Institute of Technology (NIT) Warangal",
-   "unranked": false,
-   "score": 65.3,
-   "parts": {
-    "national_standing": 29,
-    "institution_status": 100,
-    "programme_strength": 85,
-    "support": 50,
-    "data_confidence": 80
-   },
-   "why": "NIRF 2025 Engineering #28; institute of national importance or a national research institute; UG admission through a national or state common test",
    "rank": 17,
    "tie": false
   },
@@ -418,12 +418,12 @@
    ],
    "search": "Motilal Nehru National Institute of Technology (MNNIT) Allahabad",
    "unranked": false,
-   "score": 62.1,
+   "score": 65.1,
    "parts": {
     "national_standing": 14,
     "institution_status": 100,
     "programme_strength": 85,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Engineering #62; institute of national importance or a national research institute; UG admission through a national or state common test",
@@ -441,12 +441,12 @@
    ],
    "search": "National Institute of Technology (NIT) Andhra Pradesh",
    "unranked": true,
-   "score": 62.0,
+   "score": 65.0,
    "parts": {
     "national_standing": 20,
     "institution_status": 100,
     "programme_strength": 85,
-    "support": 50,
+    "support": 80,
     "data_confidence": 80
    },
    "why": "no published NIRF rank found; institute of national importance or a national research institute; UG admission through a national or state common test",
@@ -465,12 +465,12 @@
    ],
    "search": "National Institute of Technology (NIT) Durgapur",
    "unranked": false,
-   "score": 61.6,
+   "score": 64.6,
    "parts": {
     "national_standing": 19,
     "institution_status": 100,
     "programme_strength": 85,
-    "support": 50,
+    "support": 80,
     "data_confidence": 80
    },
    "why": "NIRF 2025 Engineering #49; institute of national importance or a national research institute; UG admission through a national or state common test",
@@ -491,16 +491,39 @@
    ],
    "search": "Indian Institute of Technology (IIT) Madras",
    "unranked": false,
-   "score": 93.0,
+   "score": 96.0,
    "parts": {
     "national_standing": 100,
     "institution_status": 100,
     "programme_strength": 90,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #1, Engineering #1; institute of national importance or a national research institute; PG admission through IIT JAM or GATE",
    "rank": 1,
+   "tie": false
+  },
+  {
+   "id": "indian-institute-of-science-iisc-bengaluru",
+   "name": "Indian Institute of Science (IISc), Bengaluru",
+   "state": "Karnataka",
+   "city": "Bengaluru",
+   "ownership": "Central Government",
+   "agencies": [
+    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+   ],
+   "search": "Indian Institute of Science (IISc), Bengaluru",
+   "unranked": false,
+   "score": 93.3,
+   "parts": {
+    "national_standing": 92,
+    "institution_status": 100,
+    "programme_strength": 90,
+    "support": 80,
+    "data_confidence": 100
+   },
+   "why": "NIRF 2025 Overall #2, University #1, Research #1; institute of national importance or a national research institute; PG admission through IIT JAM or GATE",
+   "rank": 2,
    "tie": false
   },
   {
@@ -524,7 +547,7 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #3, Engineering #3; institute of national importance or a national research institute; DBT-supported M.Sc/M.Tech filled through GAT-B",
-   "rank": 2,
+   "rank": 3,
    "tie": false
   },
   {
@@ -547,31 +570,8 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Agriculture #1; institute of national importance or a national research institute; PG programme with an institute-level route",
-   "rank": 3,
-   "tie": true
-  },
-  {
-   "id": "indian-institute-of-science-iisc-bengaluru",
-   "name": "Indian Institute of Science (IISc), Bengaluru",
-   "state": "Karnataka",
-   "city": "Bengaluru",
-   "ownership": "Central Government",
-   "agencies": [
-    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
-   ],
-   "search": "Indian Institute of Science (IISc), Bengaluru",
-   "unranked": false,
-   "score": 90.3,
-   "parts": {
-    "national_standing": 92,
-    "institution_status": 100,
-    "programme_strength": 90,
-    "support": 50,
-    "data_confidence": 100
-   },
-   "why": "NIRF 2025 Overall #2, University #1, Research #1; institute of national importance or a national research institute; PG admission through IIT JAM or GATE",
    "rank": 4,
-   "tie": true
+   "tie": false
   },
   {
    "id": "indian-institute-of-technology-iit-delhi",
@@ -597,6 +597,30 @@
    "tie": false
   },
   {
+   "id": "indian-institute-of-technology-iit-kanpur",
+   "name": "Indian Institute of Technology (IIT) Kanpur",
+   "state": "Uttar Pradesh",
+   "city": "Kanpur",
+   "ownership": "Central Government",
+   "agencies": [
+    "DBT",
+    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+   ],
+   "search": "Indian Institute of Technology (IIT) Kanpur",
+   "unranked": false,
+   "score": 88.4,
+   "parts": {
+    "national_standing": 70,
+    "institution_status": 100,
+    "programme_strength": 95,
+    "support": 100,
+    "data_confidence": 100
+   },
+   "why": "NIRF 2025 Overall #5; institute of national importance or a national research institute; DBT-supported M.Sc/M.Tech filled through GAT-B",
+   "rank": 6,
+   "tie": false
+  },
+  {
    "id": "jawaharlal-nehru-university-jnu",
    "name": "Jawaharlal Nehru University (JNU)",
    "state": "Delhi",
@@ -616,31 +640,30 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #9, University #2; central university; DBT-supported M.Sc/M.Tech filled through GAT-B",
-   "rank": 6,
+   "rank": 7,
    "tie": false
   },
   {
-   "id": "indian-institute-of-technology-iit-kanpur",
-   "name": "Indian Institute of Technology (IIT) Kanpur",
-   "state": "Uttar Pradesh",
-   "city": "Kanpur",
+   "id": "icar-national-dairy-research-institute-ndri",
+   "name": "ICAR–National Dairy Research Institute (NDRI)",
+   "state": "Haryana",
+   "city": "Karnal",
    "ownership": "Central Government",
    "agencies": [
-    "DBT",
-    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+    "ICAR"
    ],
-   "search": "Indian Institute of Technology (IIT) Kanpur",
+   "search": "ICAR–National Dairy Research Institute (NDRI)",
    "unranked": false,
-   "score": 85.4,
+   "score": 85.7,
    "parts": {
-    "national_standing": 70,
+    "national_standing": 79,
     "institution_status": 100,
-    "programme_strength": 95,
-    "support": 70,
+    "programme_strength": 65,
+    "support": 100,
     "data_confidence": 100
    },
-   "why": "NIRF 2025 Overall #5; institute of national importance or a national research institute; DBT-supported M.Sc/M.Tech filled through GAT-B",
-   "rank": 7,
+   "why": "NIRF 2025 Agriculture #2; institute of national importance or a national research institute; PG programme with an institute-level route",
+   "rank": 8,
    "tie": false
   },
   {
@@ -663,7 +686,7 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #7, Engineering #6; institute of national importance or a national research institute; PG admission through IIT JAM or GATE",
-   "rank": 8,
+   "rank": 9,
    "tie": false
   },
   {
@@ -686,30 +709,30 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #13, University #4, Engineering #24; central university; DBT-supported M.Sc/M.Tech filled through GAT-B",
-   "rank": 9,
+   "rank": 10,
    "tie": false
   },
   {
-   "id": "icar-national-dairy-research-institute-ndri",
-   "name": "ICAR–National Dairy Research Institute (NDRI)",
-   "state": "Haryana",
-   "city": "Karnal",
+   "id": "banaras-hindu-university-bhu",
+   "name": "Banaras Hindu University (BHU)",
+   "state": "Uttar Pradesh",
+   "city": "Varanasi",
    "ownership": "Central Government",
    "agencies": [
-    "ICAR"
+    "DBT"
    ],
-   "search": "ICAR–National Dairy Research Institute (NDRI)",
+   "search": "Banaras Hindu University (BHU)",
    "unranked": false,
-   "score": 82.7,
+   "score": 81.4,
    "parts": {
-    "national_standing": 79,
-    "institution_status": 100,
-    "programme_strength": 65,
-    "support": 70,
+    "national_standing": 66,
+    "institution_status": 85,
+    "programme_strength": 95,
+    "support": 80,
     "data_confidence": 100
    },
-   "why": "NIRF 2025 Agriculture #2; institute of national importance or a national research institute; PG programme with an institute-level route",
-   "rank": 10,
+   "why": "NIRF 2025 Overall #10, University #6, Agriculture #4; central university; DBT-supported M.Sc/M.Tech filled through GAT-B",
+   "rank": 11,
    "tie": false
   },
   {
@@ -732,53 +755,7 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #7; institute of national importance or a national research institute; PG admission through IIT JAM or GATE",
-   "rank": 11,
-   "tie": false
-  },
-  {
-   "id": "all-india-institute-of-medical-sciences-aiims-delhi",
-   "name": "All India Institute of Medical Sciences (AIIMS) Delhi",
-   "state": "Delhi",
-   "city": "New Delhi",
-   "ownership": "Central Government",
-   "agencies": [
-    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
-   ],
-   "search": "All India Institute of Medical Sciences (AIIMS) Delhi",
-   "unranked": false,
-   "score": 79.3,
-   "parts": {
-    "national_standing": 61,
-    "institution_status": 100,
-    "programme_strength": 65,
-    "support": 100,
-    "data_confidence": 100
-   },
-   "why": "NIRF 2025 Overall #8; institute of national importance or a national research institute; PG programme with an institute-level route",
    "rank": 12,
-   "tie": false
-  },
-  {
-   "id": "banaras-hindu-university-bhu",
-   "name": "Banaras Hindu University (BHU)",
-   "state": "Uttar Pradesh",
-   "city": "Varanasi",
-   "ownership": "Central Government",
-   "agencies": [
-    "DBT"
-   ],
-   "search": "Banaras Hindu University (BHU)",
-   "unranked": false,
-   "score": 78.4,
-   "parts": {
-    "national_standing": 66,
-    "institution_status": 85,
-    "programme_strength": 95,
-    "support": 50,
-    "data_confidence": 100
-   },
-   "why": "NIRF 2025 Overall #10, University #6, Agriculture #4; central university; DBT-supported M.Sc/M.Tech filled through GAT-B",
-   "rank": 13,
    "tie": false
   },
   {
@@ -792,16 +769,16 @@
    ],
    "search": "University of Delhi (DU)",
    "unranked": false,
-   "score": 76.9,
+   "score": 79.9,
    "parts": {
     "national_standing": 62,
     "institution_status": 85,
     "programme_strength": 95,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 University #5; central university; DBT-supported M.Sc/M.Tech filled through GAT-B",
-   "rank": 14,
+   "rank": 13,
    "tie": false
   },
   {
@@ -815,16 +792,16 @@
    ],
    "search": "ICAR–Indian Veterinary Research Institute (IVRI)",
    "unranked": false,
-   "score": 76.7,
+   "score": 79.7,
    "parts": {
     "national_standing": 62,
     "institution_status": 100,
     "programme_strength": 65,
-    "support": 70,
+    "support": 100,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Agriculture #5; institute of national importance or a national research institute; PG programme with an institute-level route",
-   "rank": 15,
+   "rank": 14,
    "tie": false
   },
   {
@@ -838,16 +815,16 @@
    ],
    "search": "Indian Institute of Technology (IIT) Guwahati",
    "unranked": false,
-   "score": 76.2,
+   "score": 79.2,
    "parts": {
     "national_standing": 55,
     "institution_status": 100,
     "programme_strength": 90,
-    "support": 70,
+    "support": 100,
     "data_confidence": 70
    },
    "why": "NIRF 2025 Overall #11, Engineering #8; institute of national importance or a national research institute; PG admission through IIT JAM or GATE",
-   "rank": 16,
+   "rank": 15,
    "tie": false
   },
   {
@@ -862,16 +839,16 @@
    ],
    "search": "Punjab Agricultural University (PAU)",
    "unranked": false,
-   "score": 75.3,
+   "score": 78.3,
    "parts": {
     "national_standing": 72,
     "institution_status": 65,
     "programme_strength": 95,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Agriculture #3, Overall #81; state or UT public institution; DBT-supported M.Sc/M.Tech filled through GAT-B",
-   "rank": 17,
+   "rank": 16,
    "tie": false
   },
   {
@@ -885,15 +862,38 @@
    ],
    "search": "National Institute of Technology (NIT) Rourkela",
    "unranked": false,
-   "score": 73.4,
+   "score": 76.4,
    "parts": {
     "national_standing": 44,
     "institution_status": 100,
     "programme_strength": 90,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #34, Engineering #13; institute of national importance or a national research institute; PG admission through IIT JAM or GATE",
+   "rank": 17,
+   "tie": false
+  },
+  {
+   "id": "all-india-institute-of-medical-sciences-aiims-delhi",
+   "name": "All India Institute of Medical Sciences (AIIMS) Delhi",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "ownership": "Central Government",
+   "agencies": [
+    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+   ],
+   "search": "All India Institute of Medical Sciences (AIIMS) Delhi",
+   "unranked": false,
+   "score": 76.3,
+   "parts": {
+    "national_standing": 61,
+    "institution_status": 100,
+    "programme_strength": 65,
+    "support": 70,
+    "data_confidence": 100
+   },
+   "why": "NIRF 2025 Overall #8; institute of national importance or a national research institute; PG programme with an institute-level route",
    "rank": 18,
    "tie": false
   },
@@ -908,12 +908,12 @@
    ],
    "search": "Indian Institute of Technology (IIT) Gandhinagar",
    "unranked": false,
-   "score": 72.0,
+   "score": 75.0,
    "parts": {
     "national_standing": 40,
     "institution_status": 100,
     "programme_strength": 90,
-    "support": 70,
+    "support": 100,
     "data_confidence": 80
    },
    "why": "NIRF 2025 Engineering #16; institute of national importance or a national research institute; PG admission through IIT JAM or GATE",
@@ -1003,12 +1003,12 @@
     ],
     "search": "Indian Institute of Technology (IIT) Hyderabad",
     "unranked": true,
-    "score": 65.0,
+    "score": 68.0,
     "parts": {
      "national_standing": 20,
      "institution_status": 100,
      "programme_strength": 90,
-     "support": 70,
+     "support": 100,
      "data_confidence": 80
     },
     "why": "no published NIRF rank found; institute of national importance or a national research institute; PG admission through IIT JAM or GATE",
@@ -1225,12 +1225,12 @@
     ],
     "search": "BRIC-National Institute of Immunology (NII), New Delhi",
     "unranked": true,
-    "score": 69.0,
+    "score": 72.0,
     "parts": {
      "national_standing": 20,
      "institution_status": 100,
      "programme_strength": 100,
-     "support": 70,
+     "support": 100,
      "data_confidence": 100
     },
     "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
@@ -1249,12 +1249,12 @@
     ],
     "search": "Bose Institute (Kolkata)",
     "unranked": true,
-    "score": 69.0,
+    "score": 72.0,
     "parts": {
      "national_standing": 20,
      "institution_status": 100,
      "programme_strength": 100,
-     "support": 70,
+     "support": 100,
      "data_confidence": 100
     },
     "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
@@ -1273,12 +1273,12 @@
     ],
     "search": "CSIR-Centre for Cellular and Molecular Biology (CCMB), Hyderabad",
     "unranked": true,
-    "score": 69.0,
+    "score": 72.0,
     "parts": {
      "national_standing": 20,
      "institution_status": 100,
      "programme_strength": 100,
-     "support": 70,
+     "support": 100,
      "data_confidence": 100
     },
     "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
@@ -1297,16 +1297,18 @@
     ],
     "search": "Indian Institute of Technology (IIT) Hyderabad",
     "unranked": true,
-    "score": 67.0,
+    "score": 70.0,
     "parts": {
      "national_standing": 20,
      "institution_status": 100,
      "programme_strength": 100,
-     "support": 70,
+     "support": 100,
      "data_confidence": 80
     },
     "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
-    "in_top20": false
+    "rank": 20,
+    "tie": false,
+    "in_top20": true
    },
    {
     "id": "csir-indian-institute-of-integrative-medicine-iiim-jammu",
@@ -1680,9 +1682,7 @@
      "data_confidence": 100
     },
     "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship or test route",
-    "rank": 20,
-    "tie": true,
-    "in_top20": true
+    "in_top20": false
    },
    {
     "id": "indian-institute-of-technology-iit-mandi",
@@ -1756,6 +1756,29 @@
  "masters_candidates": 232,
  "phd": [
   {
+   "id": "indian-institute-of-science-iisc-bengaluru",
+   "name": "Indian Institute of Science (IISc), Bengaluru",
+   "state": "Karnataka",
+   "city": "Bengaluru",
+   "ownership": "Central Government",
+   "agencies": [
+    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+   ],
+   "search": "Indian Institute of Science (IISc), Bengaluru",
+   "unranked": false,
+   "score": 95.3,
+   "parts": {
+    "national_standing": 92,
+    "institution_status": 100,
+    "programme_strength": 100,
+    "support": 80,
+    "data_confidence": 100
+   },
+   "why": "NIRF 2025 Overall #2, University #1, Research #1; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
+   "rank": 1,
+   "tie": false
+  },
+  {
    "id": "icar-indian-agricultural-research-institute-iari",
    "name": "ICAR–Indian Agricultural Research Institute (IARI)",
    "state": "Delhi",
@@ -1775,7 +1798,7 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Agriculture #1; institute of national importance or a national research institute; PhD with a national fellowship or test route",
-   "rank": 1,
+   "rank": 2,
    "tie": false
   },
   {
@@ -1799,29 +1822,6 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #3, Engineering #3; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
-   "rank": 2,
-   "tie": false
-  },
-  {
-   "id": "indian-institute-of-science-iisc-bengaluru",
-   "name": "Indian Institute of Science (IISc), Bengaluru",
-   "state": "Karnataka",
-   "city": "Bengaluru",
-   "ownership": "Central Government",
-   "agencies": [
-    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
-   ],
-   "search": "Indian Institute of Science (IISc), Bengaluru",
-   "unranked": false,
-   "score": 92.3,
-   "parts": {
-    "national_standing": 92,
-    "institution_status": 100,
-    "programme_strength": 100,
-    "support": 50,
-    "data_confidence": 100
-   },
-   "why": "NIRF 2025 Overall #2, University #1, Research #1; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
    "rank": 3,
    "tie": false
   },
@@ -1836,17 +1836,64 @@
    ],
    "search": "Indian Institute of Technology (IIT) Madras",
    "unranked": false,
-   "score": 89.0,
+   "score": 92.0,
    "parts": {
     "national_standing": 100,
     "institution_status": 100,
     "programme_strength": 70,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #1, Engineering #1; institute of national importance or a national research institute; PhD programme with an institute-level route (or details not yet collected)",
    "rank": 4,
-   "tie": true
+   "tie": false
+  },
+  {
+   "id": "icar-national-dairy-research-institute-ndri",
+   "name": "ICAR–National Dairy Research Institute (NDRI)",
+   "state": "Haryana",
+   "city": "Karnal",
+   "ownership": "Central Government",
+   "agencies": [
+    "ICAR"
+   ],
+   "search": "ICAR–National Dairy Research Institute (NDRI)",
+   "unranked": false,
+   "score": 89.7,
+   "parts": {
+    "national_standing": 79,
+    "institution_status": 100,
+    "programme_strength": 85,
+    "support": 100,
+    "data_confidence": 100
+   },
+   "why": "NIRF 2025 Agriculture #2; institute of national importance or a national research institute; PhD with a national fellowship or test route",
+   "rank": 5,
+   "tie": false
+  },
+  {
+   "id": "indian-institute-of-technology-iit-kanpur",
+   "name": "Indian Institute of Technology (IIT) Kanpur",
+   "state": "Uttar Pradesh",
+   "city": "Kanpur",
+   "ownership": "Central Government",
+   "agencies": [
+    "DBT",
+    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+   ],
+   "search": "Indian Institute of Technology (IIT) Kanpur",
+   "unranked": false,
+   "score": 89.4,
+   "parts": {
+    "national_standing": 70,
+    "institution_status": 100,
+    "programme_strength": 100,
+    "support": 100,
+    "data_confidence": 100
+   },
+   "why": "NIRF 2025 Overall #5; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
+   "rank": 6,
+   "tie": false
   },
   {
    "id": "jawaharlal-nehru-university-jnu",
@@ -1868,8 +1915,8 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #9, University #2; central university; PhD with a national fellowship route at a national research body",
-   "rank": 5,
-   "tie": true
+   "rank": 7,
+   "tie": false
   },
   {
    "id": "indian-institute-of-technology-iit-roorkee",
@@ -1891,77 +1938,7 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #7, Engineering #6; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
-   "rank": 6,
-   "tie": false
-  },
-  {
-   "id": "icar-national-dairy-research-institute-ndri",
-   "name": "ICAR–National Dairy Research Institute (NDRI)",
-   "state": "Haryana",
-   "city": "Karnal",
-   "ownership": "Central Government",
-   "agencies": [
-    "ICAR"
-   ],
-   "search": "ICAR–National Dairy Research Institute (NDRI)",
-   "unranked": false,
-   "score": 86.7,
-   "parts": {
-    "national_standing": 79,
-    "institution_status": 100,
-    "programme_strength": 85,
-    "support": 70,
-    "data_confidence": 100
-   },
-   "why": "NIRF 2025 Agriculture #2; institute of national importance or a national research institute; PhD with a national fellowship or test route",
-   "rank": 7,
-   "tie": false
-  },
-  {
-   "id": "indian-institute-of-technology-iit-kanpur",
-   "name": "Indian Institute of Technology (IIT) Kanpur",
-   "state": "Uttar Pradesh",
-   "city": "Kanpur",
-   "ownership": "Central Government",
-   "agencies": [
-    "DBT",
-    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
-   ],
-   "search": "Indian Institute of Technology (IIT) Kanpur",
-   "unranked": false,
-   "score": 86.4,
-   "parts": {
-    "national_standing": 70,
-    "institution_status": 100,
-    "programme_strength": 100,
-    "support": 70,
-    "data_confidence": 100
-   },
-   "why": "NIRF 2025 Overall #5; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
    "rank": 8,
-   "tie": false
-  },
-  {
-   "id": "all-india-institute-of-medical-sciences-aiims-delhi",
-   "name": "All India Institute of Medical Sciences (AIIMS) Delhi",
-   "state": "Delhi",
-   "city": "New Delhi",
-   "ownership": "Central Government",
-   "agencies": [
-    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
-   ],
-   "search": "All India Institute of Medical Sciences (AIIMS) Delhi",
-   "unranked": false,
-   "score": 86.3,
-   "parts": {
-    "national_standing": 61,
-    "institution_status": 100,
-    "programme_strength": 100,
-    "support": 100,
-    "data_confidence": 100
-   },
-   "why": "NIRF 2025 Overall #8; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
-   "rank": 9,
    "tie": false
   },
   {
@@ -1984,7 +1961,7 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #4, Engineering #2; institute of national importance or a national research institute; PhD programme with an institute-level route (or details not yet collected)",
-   "rank": 10,
+   "rank": 9,
    "tie": false
   },
   {
@@ -2007,7 +1984,7 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #13, University #4, Engineering #24; central university; PhD with a national fellowship route at a national research body",
-   "rank": 11,
+   "rank": 10,
    "tie": false
   },
   {
@@ -2021,15 +1998,38 @@
    ],
    "search": "ICAR–Indian Veterinary Research Institute (IVRI)",
    "unranked": false,
-   "score": 80.7,
+   "score": 83.7,
    "parts": {
     "national_standing": 62,
     "institution_status": 100,
     "programme_strength": 85,
-    "support": 70,
+    "support": 100,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Agriculture #5; institute of national importance or a national research institute; PhD with a national fellowship or test route",
+   "rank": 11,
+   "tie": false
+  },
+  {
+   "id": "all-india-institute-of-medical-sciences-aiims-delhi",
+   "name": "All India Institute of Medical Sciences (AIIMS) Delhi",
+   "state": "Delhi",
+   "city": "New Delhi",
+   "ownership": "Central Government",
+   "agencies": [
+    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+   ],
+   "search": "All India Institute of Medical Sciences (AIIMS) Delhi",
+   "unranked": false,
+   "score": 83.3,
+   "parts": {
+    "national_standing": 61,
+    "institution_status": 100,
+    "programme_strength": 100,
+    "support": 70,
+    "data_confidence": 100
+   },
+   "why": "NIRF 2025 Overall #8; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
    "rank": 12,
    "tie": false
   },
@@ -2044,16 +2044,39 @@
    ],
    "search": "Indian Institute of Technology (IIT) Guwahati",
    "unranked": false,
-   "score": 78.2,
+   "score": 81.2,
    "parts": {
     "national_standing": 55,
     "institution_status": 100,
     "programme_strength": 100,
-    "support": 70,
+    "support": 100,
     "data_confidence": 70
    },
    "why": "NIRF 2025 Overall #11, Engineering #8; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
    "rank": 13,
+   "tie": false
+  },
+  {
+   "id": "indian-institute-of-technology-iit-gandhinagar",
+   "name": "Indian Institute of Technology (IIT) Gandhinagar",
+   "state": "Gujarat",
+   "city": "Gandhinagar (Palaj)",
+   "ownership": "Central Government",
+   "agencies": [
+    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
+   ],
+   "search": "Indian Institute of Technology (IIT) Gandhinagar",
+   "unranked": false,
+   "score": 77.0,
+   "parts": {
+    "national_standing": 40,
+    "institution_status": 100,
+    "programme_strength": 100,
+    "support": 100,
+    "data_confidence": 80
+   },
+   "why": "NIRF 2025 Engineering #16; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
+   "rank": 14,
    "tie": false
   },
   {
@@ -2076,29 +2099,6 @@
     "data_confidence": 100
    },
    "why": "NIRF 2025 Overall #7; institute of national importance or a national research institute; PhD programme with an institute-level route (or details not yet collected)",
-   "rank": 14,
-   "tie": false
-  },
-  {
-   "id": "indian-institute-of-technology-iit-gandhinagar",
-   "name": "Indian Institute of Technology (IIT) Gandhinagar",
-   "state": "Gujarat",
-   "city": "Gandhinagar (Palaj)",
-   "ownership": "Central Government",
-   "agencies": [
-    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
-   ],
-   "search": "Indian Institute of Technology (IIT) Gandhinagar",
-   "unranked": false,
-   "score": 74.0,
-   "parts": {
-    "national_standing": 40,
-    "institution_status": 100,
-    "programme_strength": 100,
-    "support": 70,
-    "data_confidence": 80
-   },
-   "why": "NIRF 2025 Engineering #16; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
    "rank": 15,
    "tie": false
   },
@@ -2114,12 +2114,12 @@
    ],
    "search": "Punjab Agricultural University (PAU)",
    "unranked": false,
-   "score": 70.3,
+   "score": 73.3,
    "parts": {
     "national_standing": 72,
     "institution_status": 65,
     "programme_strength": 70,
-    "support": 50,
+    "support": 80,
     "data_confidence": 100
    },
    "why": "NIRF 2025 Agriculture #3, Overall #81; state or UT public institution; PhD programme with an institute-level route (or details not yet collected)",
@@ -2137,12 +2137,12 @@
    ],
    "search": "BRIC-National Institute of Immunology (NII), New Delhi",
    "unranked": true,
-   "score": 69.0,
+   "score": 72.0,
    "parts": {
     "national_standing": 20,
     "institution_status": 100,
     "programme_strength": 100,
-    "support": 70,
+    "support": 100,
     "data_confidence": 100
    },
    "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
@@ -2160,12 +2160,12 @@
    ],
    "search": "Bose Institute (Kolkata)",
    "unranked": true,
-   "score": 69.0,
+   "score": 72.0,
    "parts": {
     "national_standing": 20,
     "institution_status": 100,
     "programme_strength": 100,
-    "support": 70,
+    "support": 100,
     "data_confidence": 100
    },
    "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
@@ -2183,12 +2183,12 @@
    ],
    "search": "CSIR-Centre for Cellular and Molecular Biology (CCMB), Hyderabad",
    "unranked": true,
-   "score": 69.0,
+   "score": 72.0,
    "parts": {
     "national_standing": 20,
     "institution_status": 100,
     "programme_strength": 100,
-    "support": 70,
+    "support": 100,
     "data_confidence": 100
    },
    "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
@@ -2196,27 +2196,27 @@
    "tie": true
   },
   {
-   "id": "icar-central-institute-of-fisheries-education-cife",
-   "name": "ICAR–Central Institute of Fisheries Education (CIFE)",
-   "state": "Maharashtra",
-   "city": "Mumbai",
+   "id": "indian-institute-of-technology-iit-hyderabad",
+   "name": "Indian Institute of Technology (IIT) Hyderabad",
+   "state": "Telangana",
+   "city": "Hyderabad (Kandi)",
    "ownership": "Central Government",
    "agencies": [
-    "ICAR"
+    "Govt. of India autonomous (IIT, AIIMS, NIT, IISER, IISc)"
    ],
-   "search": "ICAR–Central Institute of Fisheries Education (CIFE)",
+   "search": "Indian Institute of Technology (IIT) Hyderabad",
    "unranked": true,
-   "score": 69.0,
+   "score": 70.0,
    "parts": {
     "national_standing": 20,
     "institution_status": 100,
-    "programme_strength": 85,
+    "programme_strength": 100,
     "support": 100,
-    "data_confidence": 100
+    "data_confidence": 80
    },
-   "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship or test route",
+   "why": "no published NIRF rank found; institute of national importance or a national research institute; PhD with a national fellowship route at a national research body",
    "rank": 20,
-   "tie": true
+   "tie": false
   }
  ],
  "phd_candidates": 90
